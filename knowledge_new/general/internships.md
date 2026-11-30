@@ -3,7 +3,7 @@ title: "International Internships"
 url: https://pes.edu/internships
 category: general
 breadcrumb: ""
-last_crawled: "2026-11-29T07:09:10.047218+05:30"
+last_crawled: "2026-11-30T07:43:22.775279+05:30"
 ---
 
 Programs

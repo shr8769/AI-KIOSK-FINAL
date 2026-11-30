@@ -3,7 +3,7 @@ title: "Parents"
 url: https://pes.edu/parents
 category: general
 breadcrumb: ""
-last_crawled: "2026-11-29T07:07:29.082644+05:30"
+last_crawled: "2026-11-30T07:49:12.215341+05:30"
 ---
 
 ### Parents
@@ -95,4 +95,4 @@ The Student Newsletter is your guide to what’s happening on campus and in the 
 
 ## Contact Information
 
-**Phone:** +918022429391, 0801029729
+**Phone:** 0801029729, +918022429391

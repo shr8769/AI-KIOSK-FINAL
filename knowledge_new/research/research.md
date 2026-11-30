@@ -3,7 +3,7 @@ title: "Research Programs"
 url: https://pes.edu/research
 category: research
 breadcrumb: ""
-last_crawled: "2026-11-29T07:02:19.970506+05:30"
+last_crawled: "2026-11-30T07:39:56.677214+05:30"
 ---
 
 Programs

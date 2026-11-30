@@ -3,7 +3,7 @@ title: "News"
 url: https://news.pes.edu/
 category: news
 breadcrumb: ""
-last_crawled: "2026-11-29T07:12:31.000593+05:30"
+last_crawled: "2026-11-30T07:44:29.392641+05:30"
 ---
 
 HERO
@@ -13,32 +13,30 @@ PES University News
 # Stories from every campus, every day.
 
 Live · auto-updating feed
-[Clubs & Activities · PESU EC CampusCTRL + ALT + STEAL: An AI-Powered Mystery Heist Challenge of Strategy and DeductionNov 04, 2026469 views4 likes](https://news.pes.edu/12188/)
-[Alumni · PESU RR CampusFuture of Work and Skill Relevance: Industry Expert Shares Insights with StudentsNov 04, 2026342 views](https://news.pes.edu/12187/)
-[Webinar · PESU RR CampusHospitality Industry Trends, Career Opportunities and Industry Expectations: Insights from an Engaging WebinarNov 04, 2026316 views](https://news.pes.edu/12195/)
-[Workshop · PESU RR CampusBuilding Awareness on Intellectual Property: Biotechnology Department Hosts IPR & Patents WorkshopOct 30, 2026314 views](https://news.pes.edu/12194/)
-[Clubs & Activities · PESU RR CampusInk and Impact: Where Literature Met Creativity, Strategy, and InnovationNov 02, 2026256 views](https://news.pes.edu/12196/)
+[Clubs & Activities · PESU EC CampusCTRL + ALT + STEAL: An AI-Powered Mystery Heist Challenge of Strategy and DeductionNov 04, 2026481 views4 likes](https://news.pes.edu/12188/)
+[Alumni · PESU RR CampusFuture of Work and Skill Relevance: Industry Expert Shares Insights with StudentsNov 04, 2026349 views](https://news.pes.edu/12187/)
+[Webinar · PESU RR CampusHospitality Industry Trends, Career Opportunities and Industry Expectations: Insights from an Engaging WebinarNov 04, 2026322 views](https://news.pes.edu/12195/)
+[Clubs & Activities · PESU RR CampusInk and Impact: Where Literature Met Creativity, Strategy, and InnovationNov 02, 2026264 views](https://news.pes.edu/12196/)
 duplicate set for seamless loop
-[Clubs & Activities · PESU EC CampusCTRL + ALT + STEAL: An AI-Powered Mystery Heist Challenge of Strategy and DeductionNov 04, 2026469 views4 likes](https://news.pes.edu/12188/)
-[Alumni · PESU RR CampusFuture of Work and Skill Relevance: Industry Expert Shares Insights with StudentsNov 04, 2026342 views](https://news.pes.edu/12187/)
-[Webinar · PESU RR CampusHospitality Industry Trends, Career Opportunities and Industry Expectations: Insights from an Engaging WebinarNov 04, 2026316 views](https://news.pes.edu/12195/)
-[Workshop · PESU RR CampusBuilding Awareness on Intellectual Property: Biotechnology Department Hosts IPR & Patents WorkshopOct 30, 2026314 views](https://news.pes.edu/12194/)
-[Clubs & Activities · PESU RR CampusInk and Impact: Where Literature Met Creativity, Strategy, and InnovationNov 02, 2026256 views](https://news.pes.edu/12196/)
-[Innovative · PESU EC CampusMaaya 2026 – ECLECTRIA Concludes with an Electrifying Concert Night27 Oct 2026261 views](https://news.pes.edu/12186/)
-[Clubs & Activities · PESU EC CampusMaaya 2026 – ECLECTRIA: A Grand Celebration of Creativity, Culture, and Campus Spirit26 Oct 2026404 views](https://news.pes.edu/12185/)
-[Clubs & Activities · PESU RR CampusHuman Glitch: A Test of Wit, Adaptability, and Teamwork at Maaya 2K2626 Oct 2026225 views](https://news.pes.edu/12182/)
-[Staff Achievements · PESU RR CampusPES University Professor Honoured with Karnataka Nataka Academy Award26 Oct 2026664 views](https://news.pes.edu/12180/)
-[Clubs & Activities · PESU EC CampusBreakthrough 1.0: Transforming Ideas into Impact Through Innovation23 Oct 2026291 views](https://news.pes.edu/12183/)
-[Clubs & Activities · PESU RR CampusMYSTARA 2.0: A 24-Hour Marathon of Innovation and Problem-Solving22 Oct 2026264 views](https://news.pes.edu/12184/)
-[Sports · PESU RR CampusPESU Table Tennis Women Team Triumphs at Falak ’26 State-Level Sports Fest18 Oct 2026250 views](https://news.pes.edu/12189/)
+[Clubs & Activities · PESU EC CampusCTRL + ALT + STEAL: An AI-Powered Mystery Heist Challenge of Strategy and DeductionNov 04, 2026481 views4 likes](https://news.pes.edu/12188/)
+[Alumni · PESU RR CampusFuture of Work and Skill Relevance: Industry Expert Shares Insights with StudentsNov 04, 2026349 views](https://news.pes.edu/12187/)
+[Webinar · PESU RR CampusHospitality Industry Trends, Career Opportunities and Industry Expectations: Insights from an Engaging WebinarNov 04, 2026322 views](https://news.pes.edu/12195/)
+[Clubs & Activities · PESU RR CampusInk and Impact: Where Literature Met Creativity, Strategy, and InnovationNov 02, 2026264 views](https://news.pes.edu/12196/)
+[Workshop · PESU RR CampusBuilding Awareness on Intellectual Property: Biotechnology Department Hosts IPR & Patents Workshop30 Oct 2026317 views](https://news.pes.edu/12194/)
+[Innovative · PESU EC CampusMaaya 2026 – ECLECTRIA Concludes with an Electrifying Concert Night27 Oct 2026267 views](https://news.pes.edu/12186/)
+[Clubs & Activities · PESU EC CampusMaaya 2026 – ECLECTRIA: A Grand Celebration of Creativity, Culture, and Campus Spirit26 Oct 2026417 views](https://news.pes.edu/12185/)
+[Clubs & Activities · PESU RR CampusHuman Glitch: A Test of Wit, Adaptability, and Teamwork at Maaya 2K2626 Oct 2026230 views](https://news.pes.edu/12182/)
+[Staff Achievements · PESU RR CampusPES University Professor Honoured with Karnataka Nataka Academy Award26 Oct 2026669 views](https://news.pes.edu/12180/)
+[Clubs & Activities · PESU EC CampusBreakthrough 1.0: Transforming Ideas into Impact Through Innovation23 Oct 2026295 views](https://news.pes.edu/12183/)
+[Clubs & Activities · PESU RR CampusMYSTARA 2.0: A 24-Hour Marathon of Innovation and Problem-Solving22 Oct 2026269 views](https://news.pes.edu/12184/)
 duplicate set for seamless loop
-[Innovative · PESU EC CampusMaaya 2026 – ECLECTRIA Concludes with an Electrifying Concert Night27 Oct 2026261 views](https://news.pes.edu/12186/)
-[Clubs & Activities · PESU EC CampusMaaya 2026 – ECLECTRIA: A Grand Celebration of Creativity, Culture, and Campus Spirit26 Oct 2026404 views](https://news.pes.edu/12185/)
-[Clubs & Activities · PESU RR CampusHuman Glitch: A Test of Wit, Adaptability, and Teamwork at Maaya 2K2626 Oct 2026225 views](https://news.pes.edu/12182/)
-[Staff Achievements · PESU RR CampusPES University Professor Honoured with Karnataka Nataka Academy Award26 Oct 2026664 views](https://news.pes.edu/12180/)
-[Clubs & Activities · PESU EC CampusBreakthrough 1.0: Transforming Ideas into Impact Through Innovation23 Oct 2026291 views](https://news.pes.edu/12183/)
-[Clubs & Activities · PESU RR CampusMYSTARA 2.0: A 24-Hour Marathon of Innovation and Problem-Solving22 Oct 2026264 views](https://news.pes.edu/12184/)
-[Sports · PESU RR CampusPESU Table Tennis Women Team Triumphs at Falak ’26 State-Level Sports Fest18 Oct 2026250 views](https://news.pes.edu/12189/)
+[Workshop · PESU RR CampusBuilding Awareness on Intellectual Property: Biotechnology Department Hosts IPR & Patents Workshop30 Oct 2026317 views](https://news.pes.edu/12194/)
+[Innovative · PESU EC CampusMaaya 2026 – ECLECTRIA Concludes with an Electrifying Concert Night27 Oct 2026267 views](https://news.pes.edu/12186/)
+[Clubs & Activities · PESU EC CampusMaaya 2026 – ECLECTRIA: A Grand Celebration of Creativity, Culture, and Campus Spirit26 Oct 2026417 views](https://news.pes.edu/12185/)
+[Clubs & Activities · PESU RR CampusHuman Glitch: A Test of Wit, Adaptability, and Teamwork at Maaya 2K2626 Oct 2026230 views](https://news.pes.edu/12182/)
+[Staff Achievements · PESU RR CampusPES University Professor Honoured with Karnataka Nataka Academy Award26 Oct 2026669 views](https://news.pes.edu/12180/)
+[Clubs & Activities · PESU EC CampusBreakthrough 1.0: Transforming Ideas into Impact Through Innovation23 Oct 2026295 views](https://news.pes.edu/12183/)
+[Clubs & Activities · PESU RR CampusMYSTARA 2.0: A 24-Hour Marathon of Innovation and Problem-Solving22 Oct 2026269 views](https://news.pes.edu/12184/)
 Auto-scrolling — hover a row to pause
 [🔥 Hot News](https://news.pes.edu/ribbon/hot)
 [Featured](https://news.pes.edu/ribbon/featured)
@@ -56,11 +54,10 @@ Trending Now
 
 ## Most viewed in the last 30 days
 
-[01PESU EC Campus · FeaturedCTRL + ALT + STEAL: An AI-Powered Mystery Heist Challenge of Strategy and Deduction4694](https://news.pes.edu/12188/)
-[02PESU RR CampusFuture of Work and Skill Relevance: Industry Expert Shares Insights with Students3423](https://news.pes.edu/12187/)
-[03PESU RR Campus · FeaturedHospitality Industry Trends, Career Opportunities and Industry Expectations: Insights from an Engaging Webinar3162](https://news.pes.edu/12195/)
-[04PESU RR Campus · FeaturedBuilding Awareness on Intellectual Property: Biotechnology Department Hosts IPR & Patents Workshop3146](https://news.pes.edu/12194/)
-[05PESU RR Campus · HotInk and Impact: Where Literature Met Creativity, Strategy, and Innovation2562](https://news.pes.edu/12196/)
+[01PESU EC Campus · FeaturedCTRL + ALT + STEAL: An AI-Powered Mystery Heist Challenge of Strategy and Deduction4814](https://news.pes.edu/12188/)
+[02PESU RR CampusFuture of Work and Skill Relevance: Industry Expert Shares Insights with Students3493](https://news.pes.edu/12187/)
+[03PESU RR Campus · FeaturedHospitality Industry Trends, Career Opportunities and Industry Expectations: Insights from an Engaging Webinar3222](https://news.pes.edu/12195/)
+[04PESU RR Campus · HotInk and Impact: Where Literature Met Creativity, Strategy, and Innovation2642](https://news.pes.edu/12196/)
 SPORTS
 
 Sports News
@@ -68,15 +65,15 @@ Sports News
 ## Latest articles in this category
 
 [View all](https://news.pes.edu/tag/sports/)
-[PESU RR CampusPESU Sports Teams Shine at Spardha 2026PES University delivered an outstanding performance at Spardha 2026, with the Men's and Women's Table Tennis teams and the Men's Badminton team emerg…12 Oct 2026355 views](https://news.pes.edu/12192/)
-[PESU RR CampusDhruthika N Andan Wins Gold at Dasara Games 202615 Oct 2026245 views](https://news.pes.edu/12191/)
-[PESU RR CampusPESU Cricket Team Clinches Championship Title at Falak ’2617 Oct 2026280 views](https://news.pes.edu/12190/)
-[PESU RR CampusPESU Table Tennis Women Team Triumphs at Falak ’26 State-Level Sports Fest18 Oct 2026 · 250 views](https://news.pes.edu/12189/)
-[PESU RR CampusBruins Roar’26: Celebrating Sportsmanship, Teamwork, and the True Bruins Spirit18 Sep 2026 · 479 views](https://news.pes.edu/12170/)
-[PESU RR CampusPESU Student Clinches Gold at the 9th Kerala State Squash Championship29 Sep 2026 · 1283 views](https://news.pes.edu/12167/)
-[PESU RR CampusPES University Tennis Team Finishes as Runners‑Up at REVELS CUP 202628 Feb 2026 · 1931 views](https://news.pes.edu/12020/)
-[PESU RR CampusPESU Student Wins Bronze at Karnataka State Olympics 2025–2619 Jan 2026 · 1856 views](https://news.pes.edu/12018/)
-[PESU RR CampusPES University Cricket Team Wins “Udaan 26” State‑Level Tournament28 Feb 2026 · 1258 views](https://news.pes.edu/12017/)
+[PESU RR CampusPESU Sports Teams Shine at Spardha 2026PES University delivered an outstanding performance at Spardha 2026, with the Men's and Women's Table Tennis teams and the Men's Badminton team emerg…12 Oct 2026361 views](https://news.pes.edu/12192/)
+[PESU RR CampusDhruthika N Andan Wins Gold at Dasara Games 202615 Oct 2026250 views](https://news.pes.edu/12191/)
+[PESU RR CampusPESU Cricket Team Clinches Championship Title at Falak ’2617 Oct 2026286 views](https://news.pes.edu/12190/)
+[PESU RR CampusPESU Table Tennis Women Team Triumphs at Falak ’26 State-Level Sports Fest18 Oct 2026 · 254 views](https://news.pes.edu/12189/)
+[PESU RR CampusBruins Roar’26: Celebrating Sportsmanship, Teamwork, and the True Bruins Spirit18 Sep 2026 · 482 views](https://news.pes.edu/12170/)
+[PESU RR CampusPESU Student Clinches Gold at the 9th Kerala State Squash Championship29 Sep 2026 · 1288 views](https://news.pes.edu/12167/)
+[PESU RR CampusPES University Tennis Team Finishes as Runners‑Up at REVELS CUP 202628 Feb 2026 · 1935 views](https://news.pes.edu/12020/)
+[PESU RR CampusPESU Student Wins Bronze at Karnataka State Olympics 2025–2619 Jan 2026 · 1860 views](https://news.pes.edu/12018/)
+[PESU RR CampusPES University Cricket Team Wins “Udaan 26” State‑Level Tournament28 Feb 2026 · 1263 views](https://news.pes.edu/12017/)
 VIDEOS
 
 Watch
@@ -84,10 +81,10 @@ Watch
 ## PESU Featured Videos
 
 [View all videos](https://news.pes.edu/videos/)
-[PESU RR CampusAgainst the Clock: IJMC Students Take on a High‑Intensity Video Production Challenge at PES University04 Apr 2026 · 913 views](https://news.pes.edu/12074/)
-[PESU RR CampusCreate your own path: Rashmikant Joshi at Ninth Annual Convocation 2024 of PES University08 Dec 2024 · 3920 views](https://news.pes.edu/11669/)
-[PESU RR CampusThe Code of Honour - 2023, a 24-Hour Hackathon organised by PES University17 Nov 2023 · 7867 views](https://news.pes.edu/11277/)
-[PESU RR CampusSeventh Annual Convocation of PES University12 Sep 2022 · 5410 views](https://news.pes.edu/10918/)
+[PESU RR CampusAgainst the Clock: IJMC Students Take on a High‑Intensity Video Production Challenge at PES University04 Apr 2026 · 918 views](https://news.pes.edu/12074/)
+[PESU RR CampusCreate your own path: Rashmikant Joshi at Ninth Annual Convocation 2024 of PES University08 Dec 2024 · 3925 views](https://news.pes.edu/11669/)
+[PESU RR CampusThe Code of Honour - 2023, a 24-Hour Hackathon organised by PES University17 Nov 2023 · 7871 views](https://news.pes.edu/11277/)
+[PESU RR CampusSeventh Annual Convocation of PES University12 Sep 2022 · 5418 views](https://news.pes.edu/10918/)
 RESEARCH
 
 Research News
@@ -95,15 +92,15 @@ Research News
 ## Latest articles in this category
 
 [View all](https://news.pes.edu/tag/research/)
-[PESU RR CampusWorkshop on SPSS: Empowering Researchers with Data-Driven InsightsA workshop on SPSS was conducted to help participants develop essential skills in statistical data analysis and research methodology.01 Oct 2026597 views](https://news.pes.edu/12173/)
-[PESUIMSRCME on Biomarkers in Translational Medicine Highlights Advances in Patient-Centered Healthcare21 Aug 2026632 views](https://news.pes.edu/12147/)
-[PESU EC CampusPES University Research Scholars Win First Prize at Nano Jatha 202604 Aug 2026884 views](https://news.pes.edu/12134/)
-[PESU EC CampusAdvancing Ethical Research in the Age of Artificial Intelligence: Two-Day Faculty Development Programme at PES University17 Jul 2026 · 674 views](https://news.pes.edu/12131/)
-[PESU EC CampusPES University Hosts Symposium 2.0 on AI in the Manufacturing Industry16 Feb 2026 · 2090 views](https://news.pes.edu/12004/)
-[PESU RR CampusResearch Conclave 2026 | Fostering Innovation and Intellectual Dialogue at PES University05 Jan 2026 · 2011 views](https://news.pes.edu/11993/)
-[PESU RR CampusPES University Hosts Inter‑Institutional Multidisciplinary Research Workshop 202515 Dec 2025 · 2421 views](https://news.pes.edu/11987/)
-[PESU EC CampusPES University and HCLTech Forge Strategic Partnership with Engineering Design Studio Launch20 Sep 2025 · 2551 views](https://news.pes.edu/11907/)
-[PESU EC CampusHealthcare stream magazine released18 Apr 2025 · 5433 views](https://news.pes.edu/11815/)
+[PESU RR CampusWorkshop on SPSS: Empowering Researchers with Data-Driven InsightsA workshop on SPSS was conducted to help participants develop essential skills in statistical data analysis and research methodology.01 Oct 2026601 views](https://news.pes.edu/12173/)
+[PESUIMSRCME on Biomarkers in Translational Medicine Highlights Advances in Patient-Centered Healthcare21 Aug 2026638 views](https://news.pes.edu/12147/)
+[PESU EC CampusPES University Research Scholars Win First Prize at Nano Jatha 202604 Aug 2026890 views](https://news.pes.edu/12134/)
+[PESU EC CampusAdvancing Ethical Research in the Age of Artificial Intelligence: Two-Day Faculty Development Programme at PES University17 Jul 2026 · 677 views](https://news.pes.edu/12131/)
+[PESU EC CampusPES University Hosts Symposium 2.0 on AI in the Manufacturing Industry16 Feb 2026 · 2097 views](https://news.pes.edu/12004/)
+[PESU RR CampusResearch Conclave 2026 | Fostering Innovation and Intellectual Dialogue at PES University05 Jan 2026 · 2016 views](https://news.pes.edu/11993/)
+[PESU RR CampusPES University Hosts Inter‑Institutional Multidisciplinary Research Workshop 202515 Dec 2025 · 2426 views](https://news.pes.edu/11987/)
+[PESU EC CampusPES University and HCLTech Forge Strategic Partnership with Engineering Design Studio Launch20 Sep 2025 · 2559 views](https://news.pes.edu/11907/)
+[PESU EC CampusHealthcare stream magazine released18 Apr 2025 · 5437 views](https://news.pes.edu/11815/)
 EXPLORE BY TOPIC
 
 Explore by Topic
@@ -146,30 +143,30 @@ Latest News
 ## All stories, newest first
 
 2077 articles · Page 1 of 87
-[Clubs & ActivitiesPESU EC CampusCTRL + ALT + STEAL: An AI-Powered Mystery Heist Challenge of Strategy and DeductionNov 04, 20264694](https://news.pes.edu/12188/)
-[WebinarPESU RR CampusHospitality Industry Trends, Career Opportunities and Industry Expectations: Insights from an Engaging WebinarNov 04, 20263162](https://news.pes.edu/12195/)
-[AlumniPESU RR CampusFuture of Work and Skill Relevance: Industry Expert Shares Insights with StudentsNov 04, 20263423](https://news.pes.edu/12187/)
-[Clubs & ActivitiesPESU RR CampusInk and Impact: Where Literature Met Creativity, Strategy, and InnovationNov 02, 20262562](https://news.pes.edu/12196/)
-[WorkshopPESU RR CampusBuilding Awareness on Intellectual Property: Biotechnology Department Hosts IPR & Patents WorkshopOct 30, 20263146](https://news.pes.edu/12194/)
-[InnovativePESU EC CampusMaaya 2026 – ECLECTRIA Concludes with an Electrifying Concert NightOct 27, 20262614](https://news.pes.edu/12186/)
-[Staff AchievementsPESU RR CampusPES University Professor Honoured with Karnataka Nataka Academy AwardOct 26, 20266645](https://news.pes.edu/12180/)
-[Clubs & ActivitiesPESU RR CampusHuman Glitch: A Test of Wit, Adaptability, and Teamwork at Maaya 2K26Oct 26, 20262253](https://news.pes.edu/12182/)
-[Clubs & ActivitiesPESU EC CampusMaaya 2026 – ECLECTRIA: A Grand Celebration of Creativity, Culture, and Campus SpiritOct 26, 20264043](https://news.pes.edu/12185/)
-[Clubs & ActivitiesPESU EC CampusBreakthrough 1.0: Transforming Ideas into Impact Through InnovationOct 23, 20262912](https://news.pes.edu/12183/)
-[Clubs & ActivitiesPESU RR CampusMYSTARA 2.0: A 24-Hour Marathon of Innovation and Problem-SolvingOct 22, 20262643](https://news.pes.edu/12184/)
-[SportsPESU RR CampusPESU Table Tennis Women Team Triumphs at Falak ’26 State-Level Sports FestOct 18, 20262502](https://news.pes.edu/12189/)
-[SportsPESU RR CampusPESU Cricket Team Clinches Championship Title at Falak ’26Oct 17, 20262803](https://news.pes.edu/12190/)
-[SportsPESU RR CampusDhruthika N Andan Wins Gold at Dasara Games 2026Oct 15, 20262454](https://news.pes.edu/12191/)
-[MotivationPESU RR CampusKala-Niti: A Unique Blend of Creativity, Strategy, and Problem-SolvingOct 12, 20262855](https://news.pes.edu/12193/)
-[SportsPESU RR CampusPESU Sports Teams Shine at Spardha 2026Oct 12, 20263553](https://news.pes.edu/12192/)
-[ConferencePESU RR Campus7th Young Visionary Housekeepers National Convention and 9th PHA Yuva Anniversary: Celebrating Innovation in HospitalityOct 06, 20264373](https://news.pes.edu/12178/)
-[EventPESU RR CampusA.R. Rahman's Wonderment Tour: A Night of Music, Magic, and Event Management ExcellenceOct 06, 20265412](https://news.pes.edu/12179/)
-[Interactive SessionPESU RR CampusIndustrial Visit to Rameshwaram Café: Bridging Classroom Learning with Industry ExperienceOct 06, 20265308](https://news.pes.edu/12177/)
-[Clubs & ActivitiesPESU RR CampusGandhi Jayanthi Celebration: Honouring the Legacy of Mahatma GandhiOct 03, 20263702](https://news.pes.edu/12181/)
-[Clubs & ActivitiesPESU RR CampusVoices of Change: Empowering Students to Become Catalysts for Social ImpactOct 02, 20264814](https://news.pes.edu/12176/)
-[InfoSessionPESU RR CampusB-Talk #47: Exploring the Agentic AI Revolution in BusinessOct 02, 20264683](https://news.pes.edu/12175/)
-[ResearchPESU RR CampusWorkshop on SPSS: Empowering Researchers with Data-Driven InsightsOct 01, 20265975](https://news.pes.edu/12173/)
-[SportsPESU RR CampusPESU Student Clinches Gold at the 9th Kerala State Squash ChampionshipSep 29, 202612834](https://news.pes.edu/12167/)
+[Clubs & ActivitiesPESU EC CampusCTRL + ALT + STEAL: An AI-Powered Mystery Heist Challenge of Strategy and DeductionNov 04, 20264814](https://news.pes.edu/12188/)
+[WebinarPESU RR CampusHospitality Industry Trends, Career Opportunities and Industry Expectations: Insights from an Engaging WebinarNov 04, 20263222](https://news.pes.edu/12195/)
+[AlumniPESU RR CampusFuture of Work and Skill Relevance: Industry Expert Shares Insights with StudentsNov 04, 20263493](https://news.pes.edu/12187/)
+[Clubs & ActivitiesPESU RR CampusInk and Impact: Where Literature Met Creativity, Strategy, and InnovationNov 02, 20262642](https://news.pes.edu/12196/)
+[WorkshopPESU RR CampusBuilding Awareness on Intellectual Property: Biotechnology Department Hosts IPR & Patents WorkshopOct 30, 20263176](https://news.pes.edu/12194/)
+[InnovativePESU EC CampusMaaya 2026 – ECLECTRIA Concludes with an Electrifying Concert NightOct 27, 20262674](https://news.pes.edu/12186/)
+[Staff AchievementsPESU RR CampusPES University Professor Honoured with Karnataka Nataka Academy AwardOct 26, 20266695](https://news.pes.edu/12180/)
+[Clubs & ActivitiesPESU RR CampusHuman Glitch: A Test of Wit, Adaptability, and Teamwork at Maaya 2K26Oct 26, 20262303](https://news.pes.edu/12182/)
+[Clubs & ActivitiesPESU EC CampusMaaya 2026 – ECLECTRIA: A Grand Celebration of Creativity, Culture, and Campus SpiritOct 26, 20264174](https://news.pes.edu/12185/)
+[Clubs & ActivitiesPESU EC CampusBreakthrough 1.0: Transforming Ideas into Impact Through InnovationOct 23, 20262952](https://news.pes.edu/12183/)
+[Clubs & ActivitiesPESU RR CampusMYSTARA 2.0: A 24-Hour Marathon of Innovation and Problem-SolvingOct 22, 20262693](https://news.pes.edu/12184/)
+[SportsPESU RR CampusPESU Table Tennis Women Team Triumphs at Falak ’26 State-Level Sports FestOct 18, 20262542](https://news.pes.edu/12189/)
+[SportsPESU RR CampusPESU Cricket Team Clinches Championship Title at Falak ’26Oct 17, 20262863](https://news.pes.edu/12190/)
+[SportsPESU RR CampusDhruthika N Andan Wins Gold at Dasara Games 2026Oct 15, 20262504](https://news.pes.edu/12191/)
+[MotivationPESU RR CampusKala-Niti: A Unique Blend of Creativity, Strategy, and Problem-SolvingOct 12, 20262905](https://news.pes.edu/12193/)
+[SportsPESU RR CampusPESU Sports Teams Shine at Spardha 2026Oct 12, 20263613](https://news.pes.edu/12192/)
+[ConferencePESU RR Campus7th Young Visionary Housekeepers National Convention and 9th PHA Yuva Anniversary: Celebrating Innovation in HospitalityOct 06, 20264403](https://news.pes.edu/12178/)
+[EventPESU RR CampusA.R. Rahman's Wonderment Tour: A Night of Music, Magic, and Event Management ExcellenceOct 06, 20265482](https://news.pes.edu/12179/)
+[Interactive SessionPESU RR CampusIndustrial Visit to Rameshwaram Café: Bridging Classroom Learning with Industry ExperienceOct 06, 20265368](https://news.pes.edu/12177/)
+[Clubs & ActivitiesPESU RR CampusGandhi Jayanthi Celebration: Honouring the Legacy of Mahatma GandhiOct 03, 20263772](https://news.pes.edu/12181/)
+[Clubs & ActivitiesPESU RR CampusVoices of Change: Empowering Students to Become Catalysts for Social ImpactOct 02, 20264864](https://news.pes.edu/12176/)
+[InfoSessionPESU RR CampusB-Talk #47: Exploring the Agentic AI Revolution in BusinessOct 02, 20264723](https://news.pes.edu/12175/)
+[ResearchPESU RR CampusWorkshop on SPSS: Empowering Researchers with Data-Driven InsightsOct 01, 20266015](https://news.pes.edu/12173/)
+[SportsPESU RR CampusPESU Student Clinches Gold at the 9th Kerala State Squash ChampionshipSep 29, 202612884](https://news.pes.edu/12167/)
 These links don't self-paginate the homepage — they jump straight
            into the full "Latest News" listing page at that page number.
 1
