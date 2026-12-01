@@ -3,7 +3,7 @@ title: "Important Information"
 url: https://pes.edu/important
 category: general
 breadcrumb: ""
-last_crawled: "2026-11-30T07:46:13.264183+05:30"
+last_crawled: "2026-12-01T15:05:44.195158+05:30"
 ---
 
 Programs
@@ -19,16 +19,16 @@ UGC Proforma for submission of Information by State private Universities for Asc
 
 Submitted to University Grants Commission, Bahadurshah Zafar Marg, New Delhi-110002.
 
-[PES University Profroma to UGC](https://pes.edu/wp-content/uploads/2025/09/PES_University_Profroma_To_UGC.pdf)
-[Profile of PES University](https://pes.edu/wp-content/uploads/2025/09/PROFILE_OF_PES_UNIVERSITY.pdf)
+[PES University Profroma to UGC](https://drive.google.com/file/d/1nTieBEJ0Y29rS2dmkrqoOG-cg3sxo_S1/view?usp=sharing)
+[Profile of PES University](https://drive.google.com/file/d/1WJ1CEXy2a-TefipyeXow8yAIJMFOn3HC/view?usp=sharing)
 
 ### PESU Status Notification Letter from UGC
 
-[PES University Letter Status UGC](https://pes.edu/wp-content/uploads/2025/09/PES_University_Letter_status_UGC.pdf)
+[PES University Letter Status UGC](https://drive.google.com/file/d/1ZUKRnaXW-oBaF31W2BwYy20LVKTrWF-g/view?usp=sharing)
 
 ### PES University Act
 
-[The PES University Act (10 MB)](https://pes.edu/wp-content/uploads/2025/09/THE_PES_UNIVERSITY_ACT.pdf)
+[The PES University Act (10 MB)](https://drive.google.com/file/d/1o7mjElVvX8BUsiERm-koRxNH16R4uF5o/view?usp=sharing)
 - All Programs
 - Institutes/ Departments
 - Undergraduate

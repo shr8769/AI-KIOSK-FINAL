@@ -3,7 +3,7 @@ title: "Departments"
 url: https://pes.edu/departments
 category: departments
 breadcrumb: ""
-last_crawled: "2026-11-30T07:52:14.418054+05:30"
+last_crawled: "2026-12-01T15:12:39.363959+05:30"
 ---
 
 Programs
@@ -19,7 +19,7 @@ The various departments under our institutes are as listed below.
 - Computer Science Engineering (Artificial Intelligence and Machine Learning)
 - Electronics & Communication Engineering
 - Electrical & Electronics Engineering
-- Mechanical Engineering
+- Mechatronics Engineering
 - Biotechnology
 - Computer Applications
 

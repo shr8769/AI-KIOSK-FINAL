@@ -3,7 +3,7 @@ title: "Fee Details"
 url: https://pes.edu/fee
 category: admissions
 breadcrumb: ""
-last_crawled: "2026-11-30T07:51:54.669402+05:30"
+last_crawled: "2026-12-01T15:08:18.984913+05:30"
 ---
 
 Admissions
@@ -145,7 +145,7 @@ For more information clickhere
 
 Upto 100% finance to eligible students at nominal rate of interest by Union Bank of India (UBI)
 
-[Download Brochure](https://pes.edu/wp-content/uploads/2025/09/Education-Loan-by-UnionBank.pdf)
+[Download Brochure](https://drive.google.com/file/d/11TvOj6VCqIkzf2Oi1Mbi5QKyy01_hA-N/view?usp=sharing)
 - PES Entrance Process
 - Eligibility & Overview
 - Qualifying Exams

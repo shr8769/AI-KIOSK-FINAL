@@ -3,7 +3,7 @@ title: "History"
 url: https://pes.edu/history
 category: about
 breadcrumb: ""
-last_crawled: "2026-11-30T07:47:59.810524+05:30"
+last_crawled: "2026-12-01T15:06:23.308695+05:30"
 ---
 
 About

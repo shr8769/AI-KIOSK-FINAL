@@ -3,7 +3,7 @@ title: "Anti-Ragging"
 url: https://pes.edu/antiragging
 category: general
 breadcrumb: ""
-last_crawled: "2026-11-30T07:44:10.187831+05:30"
+last_crawled: "2026-12-01T15:13:14.523352+05:30"
 ---
 
 Programs
@@ -15,7 +15,7 @@ At PES, we are committed to providing a safe, inclusive, and respectful environm
 
 We adhere to the guidelines laid down by the University Grants Commission (UGC) and the National Medical Commission (NMC) to prevent and address incidents of ragging. Any violation will be dealt with seriously, including disciplinary action and legal consequences.
 
-[Learn more](https://pes.edu/wp-content/uploads/2025/09/antiragging-information.pdf)
+[Learn more](https://drive.google.com/file/d/1ZdQFjS-6lWkIVMzPQS74zVHZu36V6zw-/view?usp=sharing)
 - All Programs
 - Institutes/ Departments
 - Undergraduate
