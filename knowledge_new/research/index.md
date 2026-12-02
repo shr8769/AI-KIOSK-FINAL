@@ -3,7 +3,7 @@ title: "Research @ PES University"
 url: https://research.pes.edu/
 category: research
 breadcrumb: ""
-last_crawled: "2026-12-01T15:05:04.509406+05:30"
+last_crawled: "2026-12-02T22:06:32.108374+05:30"
 ---
 
 # Advancing Knowledge,Innovation& Impact
@@ -267,10 +267,10 @@ Stay updated with the latest news and announcements from across PES University.
 
 Stay updated with upcoming events happening across all PES University campuses, from workshops to convocation.
 
+[03 DecStaying Relevant in This Ever Changing World](https://events.pes.edu/11651/)
 [10 Jun31st International Advanced Computing and Communication Conference](https://events.pes.edu/11537/)
 [10 JunMulti - Agent Systems and Decentralized Intelligence](https://events.pes.edu/11523/)
 [26 NovConstitution, Conservation and the Citizen](https://events.pes.edu/11650/)
-[17 NovTechnology Law and Intellectual Property Law Summit 2026](https://events.pes.edu/11638/)
 [Browse All Events](https://events.pes.edu/)
 
 ### Student Clubs
@@ -301,6 +301,6 @@ Bengaluru – 560085, Karnataka, India
 
 ## Contact Information
 
-**Emails:** office.deanresearch@pes.edu, Emailoffice.deanresearch@pes.edu
+**Emails:** Emailoffice.deanresearch@pes.edu, office.deanresearch@pes.edu
 
 **Phone:** 2020202320, 3956768759
