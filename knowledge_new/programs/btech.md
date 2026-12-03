@@ -3,7 +3,7 @@ title: "Bachelor of Technology (B.Tech)"
 url: https://pes.edu/btech
 category: programs
 breadcrumb: ""
-last_crawled: "2026-12-02T22:05:02.077437+05:30"
+last_crawled: "2026-12-04T02:21:12.606810+05:30"
 ---
 
 Programs
@@ -177,15 +177,11 @@ Two particularly relevant initiatives that PES University has alreadyestablished
 
 ### Bajaj Engineering Skills Training (BEST)
 
-PES University’s partnership with Bajaj Auto for engineering skills development covers mechatronics, motion control, sensor technology, robotics,automationand smart manufacturing
-
-[Learn More](https://pes.edu/best/)
+PES University’s partnership with Bajaj Auto for engineering skills development covers mechatronics, motion control, sensor technology, robotics, automation and smart manufacturing
 
 ### Automation & Robotics Centre (ARC)
 
 The University’s Automation & Robotics Centre at the Electronic City campus focuses on practical, industry-oriented learning in automation and robotics.
-
-[Learn More](https://pes.edu/arc/)
 
 Career Pathways
 
@@ -267,7 +263,7 @@ Explore our campuses, discover our academic facilities and learn more about the 
 Attend an admission information session or register for a campus tour to interact with the University and make an informed decision about your future.
 
 [Book a Campus Tour](https://www.pesuacademy.com/Academy/CampusTour)
-[See our events calendare](https://events.pes.edu/calendar)
+[See our events calendar](https://events.pes.edu/calendar)
 
 ### PES Scholarships
 
