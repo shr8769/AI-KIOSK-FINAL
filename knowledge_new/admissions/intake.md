@@ -3,7 +3,7 @@ title: "Program Intake"
 url: https://pes.edu/intake
 category: admissions
 breadcrumb: ""
-last_crawled: "2026-12-04T02:19:06.945275+05:30"
+last_crawled: "2026-12-05T08:15:53.764505+05:30"
 ---
 
 Admissions

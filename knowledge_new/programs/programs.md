@@ -3,7 +3,7 @@ title: "All Programs"
 url: https://pes.edu/programs
 category: programs
 breadcrumb: ""
-last_crawled: "2026-12-04T02:17:19.383070+05:30"
+last_crawled: "2026-12-05T08:16:04.430707+05:30"
 ---
 
 Programs

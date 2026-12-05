@@ -3,7 +3,7 @@ title: "Infrastructure"
 url: https://pes.edu/infrastructure
 category: campus_facilities
 breadcrumb: ""
-last_crawled: "2026-12-04T02:26:00.281389+05:30"
+last_crawled: "2026-12-05T08:10:58.249199+05:30"
 ---
 
 About

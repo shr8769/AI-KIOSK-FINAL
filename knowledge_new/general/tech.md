@@ -3,7 +3,7 @@ title: "Science & Tech"
 url: https://pes.edu/tech
 category: general
 breadcrumb: ""
-last_crawled: "2026-12-04T02:19:24.582560+05:30"
+last_crawled: "2026-12-05T08:20:32.884571+05:30"
 ---
 
 Campus Life

@@ -3,7 +3,7 @@ title: "History"
 url: https://pes.edu/history
 category: about
 breadcrumb: ""
-last_crawled: "2026-12-04T02:15:13.904856+05:30"
+last_crawled: "2026-12-05T08:18:29.052635+05:30"
 ---
 
 About
@@ -35,7 +35,7 @@ Expansion into pre-university and undergraduate education.
 
 ### 1965
 
-Founded as the People’s Education Society (PES) by Prof. M.R. Doreswamy, starting with a school for underprivileged children in Thyagarajanagar, Bengaluru.
+Founded as the People’s Education Society (PES) by Late Dr. M R Doreswamy, starting with a school for underprivileged children in Thyagarajanagar, Bengaluru.
 
 - The PES Way
 - History

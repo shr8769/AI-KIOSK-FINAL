@@ -3,7 +3,7 @@ title: "IQAC"
 url: https://pes.edu/iqac
 category: general
 breadcrumb: ""
-last_crawled: "2026-12-04T02:20:36.227500+05:30"
+last_crawled: "2026-12-05T08:21:20.844596+05:30"
 ---
 
 Programs
