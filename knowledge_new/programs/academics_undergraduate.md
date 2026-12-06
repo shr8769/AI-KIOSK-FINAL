@@ -3,7 +3,7 @@ title: "Undergraduate Programs"
 url: https://pes.edu/academics/undergraduate
 category: programs
 breadcrumb: ""
-last_crawled: "2026-12-05T08:12:12.998322+05:30"
+last_crawled: "2026-12-06T07:33:58.042483+05:30"
 ---
 
 Programs

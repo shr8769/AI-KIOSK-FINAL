@@ -3,7 +3,7 @@ title: "Work Integrated Learning Program"
 url: https://pes.edu/wilp
 category: general
 breadcrumb: ""
-last_crawled: "2026-12-05T08:20:12.959925+05:30"
+last_crawled: "2026-12-06T07:32:24.466364+05:30"
 ---
 
 Programs

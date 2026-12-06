@@ -3,7 +3,7 @@ title: "PES University - Admissions"
 url: https://admissions.pes.edu/
 category: admissions
 breadcrumb: ""
-last_crawled: "2026-12-05T08:13:59.536489+05:30"
+last_crawled: "2026-12-06T07:34:47.139558+05:30"
 ---
 
 Admissions
