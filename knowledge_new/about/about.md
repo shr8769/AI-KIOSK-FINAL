@@ -3,7 +3,7 @@ title: "About Us"
 url: https://pes.edu/about
 category: about
 breadcrumb: ""
-last_crawled: "2026-12-06T07:30:01.157892+05:30"
+last_crawled: "2026-12-07T07:34:15.652396+05:30"
 ---
 
 About
