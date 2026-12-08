@@ -3,7 +3,7 @@ title: "The PES Way"
 url: https://pes.edu/pesway
 category: general
 breadcrumb: ""
-last_crawled: "2026-12-07T07:33:35.498134+05:30"
+last_crawled: "2026-12-08T12:31:18.128738+05:30"
 ---
 
 About

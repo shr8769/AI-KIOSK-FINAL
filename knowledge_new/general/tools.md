@@ -3,7 +3,7 @@ title: "Learning Tools"
 url: https://pes.edu/tools
 category: general
 breadcrumb: ""
-last_crawled: "2026-12-07T07:37:56.865958+05:30"
+last_crawled: "2026-12-08T12:34:53.920423+05:30"
 ---
 
 Programs

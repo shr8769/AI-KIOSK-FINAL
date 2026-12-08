@@ -3,7 +3,7 @@ title: "Research @ PES University"
 url: https://research.pes.edu/
 category: research
 breadcrumb: ""
-last_crawled: "2026-12-07T07:36:01.511448+05:30"
+last_crawled: "2026-12-08T12:24:13.422670+05:30"
 ---
 
 # Advancing Knowledge,Innovation& Impact
