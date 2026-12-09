@@ -3,7 +3,7 @@ title: "Ph.D / M.Tech by Research"
 url: https://pes.edu/phd
 category: programs
 breadcrumb: ""
-last_crawled: "2026-12-08T12:37:09.702202+05:30"
+last_crawled: "2026-12-09T10:44:34.421546+05:30"
 ---
 
 ### Ph.D / M.Tech by Research

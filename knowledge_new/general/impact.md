@@ -3,7 +3,7 @@ title: "Social Impact"
 url: https://pes.edu/impact
 category: general
 breadcrumb: ""
-last_crawled: "2026-12-08T12:25:31.172598+05:30"
+last_crawled: "2026-12-09T10:39:19.855409+05:30"
 ---
 
 Campus Life

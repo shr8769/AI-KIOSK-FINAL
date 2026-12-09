@@ -3,7 +3,7 @@ title: "Newsletters"
 url: https://pes.edu/newsletters
 category: news
 breadcrumb: ""
-last_crawled: "2026-12-08T12:25:40.236009+05:30"
+last_crawled: "2026-12-09T10:36:41.941265+05:30"
 ---
 
 Campus Life

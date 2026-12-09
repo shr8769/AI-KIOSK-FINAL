@@ -3,7 +3,7 @@ title: "Careers"
 url: https://pes.edu/careers
 category: placements
 breadcrumb: ""
-last_crawled: "2026-12-08T12:23:44.443370+05:30"
+last_crawled: "2026-12-09T10:42:00.428460+05:30"
 ---
 
 ### Work With Us
