@@ -3,7 +3,7 @@ title: "Giving to PES"
 url: https://pes.edu/give
 category: general
 breadcrumb: ""
-last_crawled: "2026-12-09T10:40:26.469782+05:30"
+last_crawled: "2026-12-10T14:34:34.608810+05:30"
 ---
 
 ### Giving to PES

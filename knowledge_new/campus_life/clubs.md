@@ -3,7 +3,7 @@ title: "Clubs and Activities"
 url: https://pes.edu/clubs
 category: campus_life
 breadcrumb: ""
-last_crawled: "2026-12-09T10:35:10.202515+05:30"
+last_crawled: "2026-12-10T14:40:51.088202+05:30"
 ---
 
 Campus Life

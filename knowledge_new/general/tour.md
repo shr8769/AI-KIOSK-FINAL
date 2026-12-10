@@ -3,7 +3,7 @@ title: "Campus Tour"
 url: https://pes.edu/tour
 category: general
 breadcrumb: ""
-last_crawled: "2026-12-09T10:31:47.617218+05:30"
+last_crawled: "2026-12-10T14:38:26.747090+05:30"
 ---
 
 Admissions

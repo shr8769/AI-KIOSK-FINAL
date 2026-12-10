@@ -3,7 +3,7 @@ title: "Internal Committee"
 url: https://pes.edu/committee
 category: general
 breadcrumb: ""
-last_crawled: "2026-12-09T10:40:44.082732+05:30"
+last_crawled: "2026-12-10T14:35:03.975037+05:30"
 ---
 
 Programs
@@ -77,4 +77,4 @@ PESU ICC guidelines
 
 ## Contact Information
 
-**Emails:** nanitha@pes.edu, poojaagarwal@pes.edu, psychiatry@pesuimsr.pes.edu, jayshreenadig@pes.edu, pesuicmember@pes.edu, sajeevnair@pes.edu, ankitapandey@pes.edu, reka.disha@gmail.com, 168@pesu.pes.edu, chandvinishekar@gmail.com
+**Emails:** ankitapandey@pes.edu, pesuicmember@pes.edu, 168@pesu.pes.edu, psychiatry@pesuimsr.pes.edu, sajeevnair@pes.edu, chandvinishekar@gmail.com, reka.disha@gmail.com, nanitha@pes.edu, poojaagarwal@pes.edu, jayshreenadig@pes.edu

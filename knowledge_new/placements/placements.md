@@ -3,7 +3,7 @@ title: "Placements"
 url: https://pes.edu/placements
 category: placements
 breadcrumb: ""
-last_crawled: "2026-12-09T10:30:38.438511+05:30"
+last_crawled: "2026-12-10T14:30:35.889583+05:30"
 ---
 
 ### Placements
@@ -33,10 +33,10 @@ Participating Companies
 67
 lpa
 Highest Salary Offered
-1668
+1666
 +
 Placements Offers
-1374
+1372
 +
 Internships Offers
 

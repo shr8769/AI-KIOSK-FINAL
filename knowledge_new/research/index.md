@@ -3,7 +3,7 @@ title: "Research @ PES University"
 url: https://research.pes.edu/
 category: research
 breadcrumb: ""
-last_crawled: "2026-12-09T10:42:09.650625+05:30"
+last_crawled: "2026-12-10T14:38:54.168550+05:30"
 ---
 
 # Advancing Knowledge,Innovation& Impact
@@ -258,9 +258,9 @@ What's On
 
 Stay updated with the latest news and announcements from across PES University.
 
-[04 NovCTRL + ALT + STEAL: An AI-Powered Mystery Heist Challenge of Strategy and Deduction](https://news.pes.edu/12188/)
-[04 NovHospitality Industry Trends, Career Opportunities and Industry Expectations: Insights from an Engaging Webinar](https://news.pes.edu/12195/)
-[04 NovFuture of Work and Skill Relevance: Industry Expert Shares Insights with Students](https://news.pes.edu/12187/)
+[18 DecINFINI – National Sports Fest 2026 Concludes Successfully at PES University](https://news.pes.edu/12199/)
+[09 DecPESU Student Cricketer Dheeraj J Gowda Excels in National and State-Level Cricket](https://news.pes.edu/12197/)
+[05 DecPES University Student Wins ₹20 Lakh at Builders ’26 with AI Innovation Inspired by Grandmother’s Struggle](https://news.pes.edu/12198/)
 [Browse All News](https://news.pes.edu/)
 
 ### Events
