@@ -3,7 +3,7 @@ title: "Important Dates"
 url: https://pes.edu/important-dates
 category: important_dates
 breadcrumb: ""
-last_crawled: "2026-12-10T14:41:55.255931+05:30"
+last_crawled: "2026-12-11T16:11:54.210533+05:30"
 ---
 
 Admissions

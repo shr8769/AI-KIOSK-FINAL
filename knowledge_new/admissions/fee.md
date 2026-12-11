@@ -3,7 +3,7 @@ title: "Fee Details"
 url: https://pes.edu/fee
 category: admissions
 breadcrumb: ""
-last_crawled: "2026-12-10T14:41:35.629072+05:30"
+last_crawled: "2026-12-11T16:15:24.820222+05:30"
 ---
 
 Admissions

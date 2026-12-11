@@ -3,7 +3,7 @@ title: "Contact"
 url: https://pes.edu/contact
 category: contact
 breadcrumb: ""
-last_crawled: "2026-12-10T14:31:14.927591+05:30"
+last_crawled: "2026-12-11T16:06:38.602311+05:30"
 ---
 
 ### Contact Us
@@ -152,6 +152,6 @@ The Student Newsletter is your guide to what’s happening on campus and in the 
 
 ## Contact Information
 
-**Emails:** admissions@pespublicschool.com, library@pes.edu, int.office@pes.edu, principal@pesimsr.pes.edu, admissions@pes.edu, pesuplacements@pes.edu, contact@amaatra.pes.edu
+**Emails:** principal@pesimsr.pes.edu, pesuplacements@pes.edu, contact@amaatra.pes.edu, int.office@pes.edu, library@pes.edu, admissions@pespublicschool.com, admissions@pes.edu
 
-**Phone:** 9901812003, +918022429391, 7729997241, 0802672949, +918026721983, +918066186610, 0801029729, +918026722108, 0801072872
+**Phone:** 0802672949, 7729997241, 0801072872, +918066186610, +918022429391, 0801029729, 9901812003, +918026721983, +918026722108
