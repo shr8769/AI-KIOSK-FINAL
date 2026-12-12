@@ -3,7 +3,7 @@ title: "Research @ PES University"
 url: https://research.pes.edu/
 category: research
 breadcrumb: ""
-last_crawled: "2026-12-11T16:12:04.248345+05:30"
+last_crawled: "2026-12-12T16:23:59.450481+05:30"
 ---
 
 # Advancing Knowledge,Innovation& Impact
@@ -303,4 +303,4 @@ Bengaluru – 560085, Karnataka, India
 
 **Emails:** office.deanresearch@pes.edu, Emailoffice.deanresearch@pes.edu
 
-**Phone:** 2020202320, 3956768759
+**Phone:** 3956768759, 2020202320

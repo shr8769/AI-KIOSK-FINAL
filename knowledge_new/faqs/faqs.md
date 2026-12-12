@@ -3,7 +3,7 @@ title: "FAQs"
 url: https://pes.edu/faqs
 category: faqs
 breadcrumb: ""
-last_crawled: "2026-12-11T16:14:29.452745+05:30"
+last_crawled: "2026-12-12T16:21:33.714115+05:30"
 ---
 
 Admissions

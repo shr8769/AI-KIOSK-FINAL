@@ -3,7 +3,7 @@ title: "Postgraduate Programs"
 url: https://pes.edu/academics/postgraduate
 category: programs
 breadcrumb: ""
-last_crawled: "2026-12-11T16:09:39.596138+05:30"
+last_crawled: "2026-12-12T16:21:43.323626+05:30"
 ---
 
 Programs
