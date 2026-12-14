@@ -3,7 +3,7 @@ title: "NIRF"
 url: https://pes.edu/nirf
 category: about
 breadcrumb: ""
-last_crawled: "2026-12-13T14:36:05.401505+05:30"
+last_crawled: "2026-12-14T14:46:44.903022+05:30"
 ---
 
 Programs
