@@ -3,7 +3,7 @@ title: "Students"
 url: https://pes.edu/students
 category: general
 breadcrumb: ""
-last_crawled: "2026-12-14T14:46:25.298060+05:30"
+last_crawled: "2026-12-15T20:47:21.934297+05:30"
 ---
 
 ### Prospective Students
@@ -91,4 +91,4 @@ The Student Newsletter is your guide to what’s happening on campus and in the 
 
 ## Contact Information
 
-**Phone:** +918022429391, 0801029729
+**Phone:** 0801029729, +918022429391

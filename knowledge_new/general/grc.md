@@ -3,7 +3,7 @@ title: "Grievances Redressal Comittee"
 url: https://pes.edu/grc
 category: general
 breadcrumb: ""
-last_crawled: "2026-12-14T14:45:14.849492+05:30"
+last_crawled: "2026-12-15T20:45:55.903151+05:30"
 ---
 
 ### Grievances Redressal Comittee (GRC)

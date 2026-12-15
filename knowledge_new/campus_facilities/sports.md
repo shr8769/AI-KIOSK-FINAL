@@ -3,7 +3,7 @@ title: "Sports & Athletics"
 url: https://pes.edu/sports
 category: campus_facilities
 breadcrumb: ""
-last_crawled: "2026-12-14T14:42:56.772485+05:30"
+last_crawled: "2026-12-15T20:38:14.801896+05:30"
 ---
 
 Campus Life
