@@ -3,7 +3,7 @@ title: "Placements"
 url: https://pes.edu/placements
 category: placements
 breadcrumb: ""
-last_crawled: "2026-12-15T20:35:34.407543+05:30"
+last_crawled: "2026-12-16T14:52:27.409262+05:30"
 ---
 
 ### Placements
@@ -26,7 +26,7 @@ Our strong placement outcomes are a result of our focus on comprehensive career 
 
 Our graduates are recruited for diverse roles in Technology, Administration, Business Development, Employee Engagement, People’s Operations, Marketing, and Finance, among others. The graduating batch of 2026 was placed exceptionally well across each major sector and industry. A detailed report of these placement seasons can be viewed in the Placement Brochure.
 
-431
+432
 +
 Participating Companies
 ₹

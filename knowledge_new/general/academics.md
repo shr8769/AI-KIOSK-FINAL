@@ -3,7 +3,7 @@ title: "Academics"
 url: https://pes.edu/academics
 category: general
 breadcrumb: ""
-last_crawled: "2026-12-15T20:35:25.082921+05:30"
+last_crawled: "2026-12-16T14:51:55.059225+05:30"
 ---
 
 Programs

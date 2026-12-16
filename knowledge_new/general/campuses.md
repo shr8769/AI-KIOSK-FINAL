@@ -3,7 +3,7 @@ title: "Campuses"
 url: https://pes.edu/campuses
 category: general
 breadcrumb: ""
-last_crawled: "2026-12-15T20:43:51.236821+05:30"
+last_crawled: "2026-12-16T15:16:04.148597+05:30"
 ---
 
 Campus Life

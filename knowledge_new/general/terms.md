@@ -3,7 +3,7 @@ title: "Terms & Conditions"
 url: https://pes.edu/terms
 category: general
 breadcrumb: ""
-last_crawled: "2026-12-15T20:45:20.281627+05:30"
+last_crawled: "2026-12-16T15:09:39.693297+05:30"
 ---
 
 Programs
