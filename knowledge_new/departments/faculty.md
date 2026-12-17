@@ -3,7 +3,7 @@ title: "Faculty"
 url: https://pes.edu/faculty
 category: departments
 breadcrumb: ""
-last_crawled: "2026-12-16T14:58:19.658071+05:30"
+last_crawled: "2026-12-17T07:06:24.306955+05:30"
 ---
 
 About
