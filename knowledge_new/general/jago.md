@@ -3,7 +3,7 @@ title: "JAGO"
 url: https://pes.edu/jago
 category: general
 breadcrumb: ""
-last_crawled: "2026-12-17T07:18:34.276441+05:30"
+last_crawled: "2026-12-18T05:33:07.726852+05:30"
 ---
 
 PES University · Meet the Mascot

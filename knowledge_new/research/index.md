@@ -3,7 +3,7 @@ title: "Research @ PES University"
 url: https://research.pes.edu/
 category: research
 breadcrumb: ""
-last_crawled: "2026-12-17T07:08:23.432831+05:30"
+last_crawled: "2026-12-18T05:31:12.895070+05:30"
 ---
 
 # Advancing Knowledge,Innovation& Impact
@@ -259,8 +259,8 @@ What's On
 Stay updated with the latest news and announcements from across PES University.
 
 [18 DecINFINI – National Sports Fest 2026 Concludes Successfully at PES University](https://news.pes.edu/12199/)
+[10 DecPES University Student Zaiba Qurath Ul Ain Crowned Overall Grand Champion at State-Level Karate Tournament](https://news.pes.edu/12209/)
 [09 DecPESU Student Cricketer Dheeraj J Gowda Excels in National and State-Level Cricket](https://news.pes.edu/12197/)
-[05 DecPES University Student Wins ₹20 Lakh at Builders ’26 with AI Innovation Inspired by Grandmother’s Struggle](https://news.pes.edu/12198/)
 [Browse All News](https://news.pes.edu/)
 
 ### Events
