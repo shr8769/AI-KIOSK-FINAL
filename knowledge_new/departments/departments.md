@@ -3,7 +3,7 @@ title: "Departments"
 url: https://pes.edu/departments
 category: departments
 breadcrumb: ""
-last_crawled: "2026-12-18T05:24:46.555147+05:30"
+last_crawled: "2026-12-19T05:42:00.730243+05:30"
 ---
 
 Programs

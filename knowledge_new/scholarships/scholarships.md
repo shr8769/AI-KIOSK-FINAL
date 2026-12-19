@@ -3,7 +3,7 @@ title: "Scholarships"
 url: https://pes.edu/scholarships
 category: scholarships
 breadcrumb: ""
-last_crawled: "2026-12-18T05:25:55.558320+05:30"
+last_crawled: "2026-12-19T05:57:42.568258+05:30"
 ---
 
 Admissions
