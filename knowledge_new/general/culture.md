@@ -3,7 +3,7 @@ title: "Art & Culture"
 url: https://pes.edu/culture
 category: general
 breadcrumb: ""
-last_crawled: "2026-12-19T05:43:55.517179+05:30"
+last_crawled: "2026-12-20T05:05:34.548430+05:30"
 ---
 
 Campus Life

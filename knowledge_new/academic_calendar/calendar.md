@@ -3,7 +3,7 @@ title: "Academic Calendar"
 url: https://pes.edu/calendar
 category: academic_calendar
 breadcrumb: ""
-last_crawled: "2026-12-19T05:27:31.875232+05:30"
+last_crawled: "2026-12-20T05:24:08.059298+05:30"
 ---
 
 Programs

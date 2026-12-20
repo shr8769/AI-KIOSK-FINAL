@@ -3,7 +3,7 @@ title: "Careers"
 url: https://pes.edu/careers
 category: placements
 breadcrumb: ""
-last_crawled: "2026-12-19T06:00:05.864281+05:30"
+last_crawled: "2026-12-20T05:33:08.925637+05:30"
 ---
 
 ### Work With Us
@@ -73,4 +73,4 @@ The Student Newsletter is your guide to what’s happening on campus and in the 
 
 ## Contact Information
 
-**Emails:** careers@pes.eduWith, careers@pes.edu, careers@pes.eduYou
+**Emails:** careers@pes.edu, careers@pes.eduWith, careers@pes.eduYou
