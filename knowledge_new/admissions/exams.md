@@ -3,7 +3,7 @@ title: "Qualifying Exams​"
 url: https://pes.edu/exams
 category: admissions
 breadcrumb: ""
-last_crawled: "2026-12-20T05:31:14.141724+05:30"
+last_crawled: "2026-12-21T05:19:15.791880+05:30"
 ---
 
 Admissions

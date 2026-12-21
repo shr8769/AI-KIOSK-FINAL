@@ -3,7 +3,7 @@ title: "Bachelor of Technology (B.Tech)"
 url: https://pes.edu/btech
 category: programs
 breadcrumb: ""
-last_crawled: "2026-12-18T05:24:27.544249+05:30"
+last_crawled: "2026-12-21T05:29:59.528025+05:30"
 ---
 
 Programs

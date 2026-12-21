@@ -3,7 +3,7 @@ title: "Hostel"
 url: https://pes.edu/hostel
 category: hostels
 breadcrumb: ""
-last_crawled: "2026-12-20T04:57:50.995538+05:30"
+last_crawled: "2026-12-21T05:25:23.099455+05:30"
 ---
 
 Admissions
