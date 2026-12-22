@@ -3,43 +3,62 @@ title: "Bachelor of Technology (B.Tech)"
 url: https://pes.edu/btech
 category: programs
 breadcrumb: ""
-last_crawled: "2026-12-21T05:29:59.528025+05:30"
+last_crawled: "2026-12-22T07:56:55.589551+05:30"
 ---
 
-Programs
-All ProgramsInstitutes/ DepartmentsUndergraduatePostgraduateResearchExecutive EducationWIL ProgramFacultyLearning ToolsAcademic Calendar
+All ProgramsUndergraduatePostgraduateResearch ProgramsAcademics OverviewInstitutes & DepartmentsExecutive EducationWIL ProgramFacultyLearning ToolsAcademic Calendar
+All Programs
+[All Programs](https://pes.edu/programs/)
+[Undergraduate](https://pes.edu/undergraduate/)
+[Postgraduate](https://pes.edu/postgraduate/)
+[Research Programs](https://pes.edu/research/)
+[Academics Overview](https://pes.edu/academics/)
+[Institutes & Departments](https://pes.edu/departments/)
+[Executive Education](https://pes.edu/executive/)
+[WIL Program](https://pes.edu/wilp/)
+[Faculty](https://pes.edu/faculty/)
+[Learning Tools](https://pes.edu/tools/)
+[Academic Calendar](https://pes.edu/calendar/)
+[Home](https://pes.edu/)
+/
+[All Programs](https://pes.edu/programs/)
+/
+[Undergraduate Program](https://pes.edu/undergraduate/)
+/
+Bachelor of Technology (B.Tech)
+Hero: title + orbit of the B.Tech disciplines
+Undergraduate Program · Institute of Engineering
 
-### Undergraduate Program
-
-Institute of Engineering
-
-### Bachelor of Technology (B.Tech)
-
-[Admission & Eligibility Information](https://pes.edu/admissions/)
-[Register for Admissions](https://admissions.pes.edu/)
-
-| Program Outline |  |
-| --- | --- |
-| Program | Bachelor of Technology (B.Tech) |
-| Duration | 4 Years |
-| Approval Body | UGC |
-| Campus | Ring Road (RR) Campus, Electronic City (EC) Campus |
-| Qualifying Examinations | JEE Main / KCET |
+# Bachelor of Technology(B.Tech)
 
 The undergraduate degree in computer science offers rigorous study and training for students interested in the fast-evolving science of computing. All our courses are designed to provide a solid foundation in the field, while including skills values by industry.
 
-- All Programs
-- Institutes/ Departments
-- Undergraduate
-- Postgraduate
-- Research
-- Executive Education
-- WIL Program
-- Faculty
-- Learning Tools
-- Academic Calendar
+[Admission & Eligibility Information](https://pes.edu/admissions/)
+[Register for Admissions](https://admissions.pes.edu/)
+Duration
+4 Years
+Qualifying Examinations
+JEE Main / KCET
+Enquiry form (LeadSquared landing page)
+Admissions Open
 
-### Engineer the Future. Navigate the Real World.
+## Register forAdmissions
+
+Program Outline
+- ProgramBachelor of Technology (B.Tech)
+- Duration4 Years
+- Approval BodyUGC
+- CampusRing Road (RR) Campus, Electronic City (EC) Campus
+- Qualifying ExaminationsJEE Main / KCET
+
+[For Admissions080-10-297297](tel:08010297297)
+[Emailadmissions@pes.edu](mailto:admissions@pes.edu)
+[Admission & Eligibility Information](https://pes.edu/admissions/)
+Chapter 01 - the story: text lights up as you read, photos drift
+01
+B.Tech
+
+## Engineer the Future. Navigate the Real World.
 
 Engineering at PES University goes beyond classroom learning. Our four-year Bachelor of Technology (B.Tech) programs combine strong engineering fundamentals with emerging technologies, interdisciplinary education, hands-on learning and real-world problem-solving.
 
@@ -49,30 +68,177 @@ Through industry-relevant curricula, research opportunities, experiential learni
 
 At PES University, we empower students to become innovators, researchers, entrepreneurs and engineering professionals capable of shaping the future.
 
-### Why Pursue Engineering at PES University?
+Chapter 02 - why PES: a card rail that glides by itself; page scroll, wheel, drag and the arrows move it too
+02
+B.Tech
 
-- Future-Ready Engineering Education:A strong foundationin engineering principles complemented by emerging technologies and evolving industry requirements.
-- Industry-Relevant Curriculum:Academic programs designed to develop technicalexpertiseandapplication-orientedcompetencies.
-- Experiential Learning:Apply theoretical knowledge through laboratory sessions, practical assignments, engineeringprojectsand real-world challenges.
-- Interdisciplinary Education:Explore academic interests beyond your primary engineering discipline through the Major-Minor framework.
-- Research and Innovation:Opportunities toparticipatein research, develop innovativesolutionsand address complex engineering challenges.
-- Industry Exposure:Learn through internships, industry interactions, expertsessionsand application-oriented projects.
-- Entrepreneurship:Develop an entrepreneurial mindset and explore opportunities to transform ideas intoviablesolutions.
-- Peer-to-Peer Learning:Collaborate with fellow students through initiatives such as PESU I/O, technical clubs and student-led activities.
-- Unique Assessment Protocol:PES University has pioneered a unique assessment system for the students which includes a hybrid (on-paper, on-system)evaluationusing ISA (in-semester assessment which is internal exams) and ESA (end-semester assessment which is final exam)using our massive 1000 node digital assessmentcentre, which better assesses students’ knowledge in both subjective and objective manner.
-- Modern Learning Infrastructure:Access specialized laboratories, computing facilities, researchcentresand collaborative learning spaces.
-- Holistic Development:Develop leadership, communication,teamworkand critical-thinking skills through curricular and extracurricular engagement.
-- Career and Higher Education Opportunities:Prepare for professional careers, entrepreneurship, advancedresearchand postgraduate education in India and abroad.
+## Why Pursue Engineering at PES University?
 
-### Explore Our B.Tech Specializations
+01
+
+#### Future-Ready Engineering Education
+
+A strong foundation in engineering principles complemented by emerging technologies and evolving industry requirements.
+
+02
+
+#### Industry-Relevant Curriculum
+
+Academic programs designed to develop technical expertise and application-oriented competencies.
+
+03
+
+#### Experiential Learning
+
+Apply theoretical knowledge through laboratory sessions, practical assignments, engineering projects and real-world challenges.
+
+04
+
+#### Interdisciplinary Education
+
+Explore academic interests beyond your primary engineering discipline through the Major-Minor framework.
+
+05
+
+#### Research and Innovation
+
+Opportunities to participate in research, develop innovative solutions and address complex engineering challenges.
+
+06
+
+#### Industry Exposure
+
+Learn through internships, industry interactions, expert sessions and application-oriented projects.
+
+07
+
+#### Entrepreneurship
+
+Develop an entrepreneurial mindset and explore opportunities to transform ideas into viable solutions.
+
+08
+
+#### Peer-to-Peer Learning
+
+Collaborate with fellow students through initiatives such as PESU I/O, technical clubs and student-led activities.
+
+09
+
+#### Unique Assessment Protocol
+
+PES University has pioneered a unique assessment system for the students which includes a hybrid (on-paper, on-system) evaluation using ISA (in-semester assessment which is internal exams) and ESA (end-semester assessment which is final exam) using our massive 1000 node digital assessment centre, which better assesses students’ knowledge in both subjective and objective manner.
+
+10
+
+#### Modern Learning Infrastructure
+
+Access specialized laboratories, computing facilities, research centres and collaborative learning spaces.
+
+11
+
+#### Holistic Development
+
+Develop leadership, communication, teamwork and critical-thinking skills through curricular and extracurricular engagement.
+
+12
+
+#### Career and Higher Education Opportunities
+
+Prepare for professional careers, entrepreneurship, advanced research and postgraduate education in India and abroad.
+
+01
+
+#### Future-Ready Engineering Education
+
+A strong foundation in engineering principles complemented by emerging technologies and evolving industry requirements.
+
+02
+
+#### Industry-Relevant Curriculum
+
+Academic programs designed to develop technical expertise and application-oriented competencies.
+
+03
+
+#### Experiential Learning
+
+Apply theoretical knowledge through laboratory sessions, practical assignments, engineering projects and real-world challenges.
+
+04
+
+#### Interdisciplinary Education
+
+Explore academic interests beyond your primary engineering discipline through the Major-Minor framework.
+
+05
+
+#### Research and Innovation
+
+Opportunities to participate in research, develop innovative solutions and address complex engineering challenges.
+
+06
+
+#### Industry Exposure
+
+Learn through internships, industry interactions, expert sessions and application-oriented projects.
+
+07
+
+#### Entrepreneurship
+
+Develop an entrepreneurial mindset and explore opportunities to transform ideas into viable solutions.
+
+08
+
+#### Peer-to-Peer Learning
+
+Collaborate with fellow students through initiatives such as PESU I/O, technical clubs and student-led activities.
+
+09
+
+#### Unique Assessment Protocol
+
+PES University has pioneered a unique assessment system for the students which includes a hybrid (on-paper, on-system) evaluation using ISA (in-semester assessment which is internal exams) and ESA (end-semester assessment which is final exam) using our massive 1000 node digital assessment centre, which better assesses students’ knowledge in both subjective and objective manner.
+
+10
+
+#### Modern Learning Infrastructure
+
+Access specialized laboratories, computing facilities, research centres and collaborative learning spaces.
+
+11
+
+#### Holistic Development
+
+Develop leadership, communication, teamwork and critical-thinking skills through curricular and extracurricular engagement.
+
+12
+
+#### Career and Higher Education Opportunities
+
+Prepare for professional careers, entrepreneurship, advanced research and postgraduate education in India and abroad.
+
+Chapter 03 - choose your path: one tab per specialization
+03
+B.Tech
+
+## Explore Our B.Tech Specializations
+
+CSE
+CSE-AIML
+ECE
+EEE
+Mechatronics
+![Computer Science & Engineering](https://pes.edu/static/app/img/programs/btech/cse-3-800x203.jpg?v=1797832943)
+01
 
 ### Computer Science & Engineering
 
-The program combines fundamental computing principles with contemporary technologies, enabling students to design,developand implement scalable software and computing solutions.
+The program combines fundamental computing principles with contemporary technologies, enabling students to design, develop and implement scalable software and computing solutions.
 
 Key Learning Areas
 
-- Programming, datastructuresand algorithms
+- Programming, data structures and algorithms
 - Software engineering and application development
 - Computer networks and cybersecurity
 - Database systems and cloud computing
@@ -86,10 +252,12 @@ Software engineering, data engineering, cloud computing, cybersecurity, product 
 Campuses:Ring Road and Electronic City
 
 [Learn More](https://cs.pes.edu/)
+![Computer Science and Engineering – Artificial Intelligence & Machine Learning (CSE-AIML)](https://pes.edu/static/app/img/programs/btech/cse-aiml-800x203.jpg?v=1797832943)
+02
 
 ### Computer Science and Engineering – Artificial Intelligence & Machine Learning (CSE-AIML)
 
-The program integrates core computer science principles with advanced concepts in artificial intelligence, machinelearningand data-driven decision-making. Students explore intelligent technologies through practical projects,researchand industry-oriented learning.
+The program integrates core computer science principles with advanced concepts in artificial intelligence, machine learning and data-driven decision-making. Students explore intelligent technologies through practical projects, research and industry-oriented learning.
 
 Key Learning Areas
 
@@ -107,10 +275,12 @@ AI engineering, machine learning engineering, data science, AI research, intelli
 Campuses:Ring Road and Electronic City
 
 [Learn More](https://aiml.pes.edu/)
+![Electronics and Communication Engineering (ECE)](https://pes.edu/static/app/img/programs/btech/ece-800x203.png?v=1797832943)
+03
 
 ### Electronics and Communication Engineering (ECE)
 
-The program combines electronics,computingand communication technologies, preparing students to develop solutions for an increasingly connected and technology-driven world.
+The program combines electronics, computing and communication technologies, preparing students to develop solutions for an increasingly connected and technology-driven world.
 
 Key Learning Areas
 
@@ -128,6 +298,8 @@ Semiconductor engineering, chip design, embedded systems, telecommunications, el
 Campuses:Ring Road and Electronic City
 
 [Learn More](https://ec.pes.edu/)
+![Electrical and Electronics Engineering (EEE)](https://pes.edu/static/app/img/programs/btech/eee-800x203.jpg?v=1797832943)
+04
 
 ### Electrical and Electronics Engineering (EEE)
 
@@ -149,10 +321,12 @@ Electric mobility, renewable energy, power systems, industrial automation, energ
 Campus:Ring Road Only
 
 [Learn More](https://eee.pes.edu/)
+![Mechatronics Engineering](https://pes.edu/static/app/img/programs/btech/mechantronics-800x203.jpg?v=1797832943)
+05
 
 ### Mechatronics Engineering
 
-Mechatronics Engineering is an interdisciplinary field that integrates mechanical engineering, electronics, computer science, controlsystemsand intelligent automation to design and develop smart machines, autonomoussystemsand advanced engineering solutions.
+Mechatronics Engineering is an interdisciplinary field that integrates mechanical engineering, electronics, computer science, control systems and intelligent automation to design and develop smart machines, autonomous systems and advanced engineering solutions.
 
 The program brings together physical engineering systems and digital intelligence, preparing students for an increasingly automated, connected and technology-driven industrial landscape.
 
@@ -162,26 +336,21 @@ Key Learning Areas
 
 - Mechanical design and intelligent machines
 - Robotics and industrial automation
-- Sensors,actuatorsand motion control
+- Sensors, actuators and motion control
 - Embedded systems and microcontrollers
 - Artificial intelligence and machine vision
 - Control systems and system integration
 - Industrial Internet of Things (IIoT)
 - Smart manufacturing and Industry 4.0
 - Autonomous systems and electric mobility
-- Digital twins,simulationand rapid prototyping
+- Digital twins, simulation and rapid prototyping
 
 ### Leverage existing PES University infrastructure
 
-Two particularly relevant initiatives that PES University has alreadyestablishedare:
+Two particularly relevant initiatives that PES University has already established are:
 
-### Bajaj Engineering Skills Training (BEST)
-
-PES University’s partnership with Bajaj Auto for engineering skills development covers mechatronics, motion control, sensor technology, robotics, automation and smart manufacturing
-
-### Automation & Robotics Centre (ARC)
-
-The University’s Automation & Robotics Centre at the Electronic City campus focuses on practical, industry-oriented learning in automation and robotics.
+[Bajaj Engineering Skills Training (BEST)PES University’s partnership with Bajaj Auto for engineering skills development covers mechatronics, motion control, sensor technology, robotics, automation and smart manufacturingLearn more](https://best.pes.edu/)
+[Automation & Robotics Centre (ARC)The University’s Automation & Robotics Centre at the Electronic City campus focuses on practical, industry-oriented learning in automation and robotics.Learn more](https://pes.edu/arc/)
 
 Career Pathways
 
@@ -190,10 +359,12 @@ Robotics engineering, mechatronics engineering, industrial automation, embedded 
 Campus:Ring Road Only
 
 [Learn More](https://mech.pes.edu/)
+![Biotechnology (BT)](https://pes.edu/static/app/img/programs/btech/bt-800x203.png?v=1797832943)
+07
 
 ### Biotechnology (BT)
 
-The program brings together biological sciences, engineeringprinciplesand emerging technologies to develop innovative solutions in healthcare, agriculture,sustainabilityand industrial biotechnology.
+The program brings together biological sciences, engineering principles and emerging technologies to develop innovative solutions in healthcare, agriculture, sustainability and industrial biotechnology.
 
 Key Learning Areas
 
@@ -211,8 +382,13 @@ Biopharmaceuticals, healthcare research, bioinformatics, biotechnology product d
 Campus:Ring Road Only
 
 [Learn More](https://bt.pes.edu/)
+Chapter 04 - Major + Minor: two circles that meet
+**Major**
+**Minor**
+04
+B.Tech
 
-### Academic Flexibility – Major and Minor
+## Academic Flexibility – Major and Minor
 
 Explore beyond your engineering discipline.
 
@@ -222,25 +398,29 @@ This interdisciplinary approach allows students to broaden their technical exper
 
 For instance, students pursuing engineering disciplines such as Mechatronics or Electrical and Electronics Engineering may explore complementary learning in computing and artificial intelligence, subject to applicable academic requirements and available minor programs.
 
-### B.Tech–M.Tech Switch Program
+Chapter 05 - B.Tech-M.Tech switch: a journey bar that fills as you scroll
+05
+B.Tech
 
-Expand yourexpertise. Accelerate your academic journey.
+## B.Tech–M.Tech Switch Program
+
+Expand your expertise. Accelerate your academic journey.
 
 Eligible students can opt for the B.Tech–M.Tech Switch Program during the third year of their undergraduate studies.
 
 The program provides an opportunity to pursue an M.Tech specialization that may differ from the student’s B.Tech major, subject to the completion of prescribed academic requirements.
 
-The existing frameworkcomprises:
+The existing framework comprises:
 
-- Four years ofB.Techeducation
-- One year ofM.Techeducation
-- One year of compulsory internship
+- 1Four years of B.Tech education
+- 2One year of M.Tech education
+- 3One year of compulsory internship
 
 The program enables students to develop advanced technical expertise and interdisciplinary competencies while strengthening their research and professional capabilities.
 
 Subject to applicable University academic regulations and eligibility requirements.
 
-Research, Innovation and Entrepreneurship Transform knowledge into meaningful innovation.
+Research, Innovation and Entrepreneurship Transform knowledge into meaningful innovation.
 
 PES University encourages students to move beyond conventional learning and explore new ideas through research, experimentation, innovation and entrepreneurship.
 
@@ -250,13 +430,44 @@ From artificial intelligence and semiconductor technologies to robotics, intelli
 
 The emphasis is on developing curiosity, creativity, independent thinking and the ability to solve complex real-world problems.
 
-### Placements and Career Development
+Chapter 06 - placements: big statement + names gliding past
+Apple
+Microsoft
+Google
+META
+Amazon
+Goldman Sachs
+Apple
+Microsoft
+Google
+META
+Amazon
+Goldman Sachs
+06
+B.Tech
 
-PESB.Techdegree is one of the most widely recognized and respected academic achievements in the country. Our alumni can be found at industry-leading companies likeApple,Microsoft, Google, META, Amazon,GoldmanSachsand many more.
+## Placements and Career Development
+
+PES B.Tech degree is one of the most widely recognized and respected academic achievements in the country. Our alumni can be found at industry-leading companies like Apple, Microsoft, Google, META, Amazon, Goldman Sachs and many more.
 
 [Learn More](https://bt.pes.edu/)
+Goldman Sachs
+Amazon
+META
+Google
+Microsoft
+Apple
+Goldman Sachs
+Amazon
+META
+Google
+Microsoft
+Apple
+Chapter 07 - experience PES: floating photo mosaic
+07
+B.Tech
 
-### Experience PES University
+## Experience PES University
 
 Explore our campuses, discover our academic facilities and learn more about the engineering programs offered at PES University.
 
@@ -264,51 +475,42 @@ Attend an admission information session or register for a campus tour to interac
 
 [Book a Campus Tour](https://www.pesuacademy.com/Academy/CampusTour)
 [See our events calendar](https://events.pes.edu/calendar)
+Scholarships / Loyalty
+[PES ScholarshipsRewarding Excellence, Empowering FuturesMerit-based scholarships that recognize academic achievement and support your journey at PES University.](https://pes.edu/scholarships/)
+[PES Loyalty ProgramCelebrating Lifelong ConnectionsExclusive benefits and privileges for the extended PES community, strengthening bonds that last beyond graduation.](https://pes.edu/loyalty/)
+Placements / Attend a session
 
-### PES Scholarships
-
-Rewarding Excellence, Empowering FuturesMerit-based scholarships that recognize academic achievement and support your journey at PES University.
-
-### PES Loyalty Program
-
-Celebrating Lifelong ConnectionsExclusive benefits and privileges for the extended PES community, strengthening bonds that last beyond graduation.
-
-### Placements
+#### Placements
 
 PES B.Tech degree is one of the most widely recognized and respected academic achievements in the country. Our alumni can be found at industry-leading companies like Microsoft, Google, META, Amazon and Goldman Sachs.
 
 [Learn more](https://pes.edu/placements/)
 
-### Placements
-
-### PES B.Tech degree is one of the most widely recognized and respected academic achievements in the country. Our alumni can be found at industry-leading companies like Microsoft, Google, META, Amazon and Goldman Sachs.
-
-[More](https://pes.edu/placements/)
-
-### Attend a Session
+#### Attend a Session
 
 We hold regular events for prospective students and parents
 
 [See our events calendar](https://events.pes.edu/calendar)
+Explore
 
-### Study at PES
+## You may also beinterested in
+
+**03**
+[01Giving to PESThe generous support from patrons like you has been instrumental in the remarkable growth of our university. Your continued contribution will play a vital role in transforming PES into a world-class university.](https://pes.edu/give/)
+[02Staying in TouchJoin Alumni Network: The PES website supports the alumni network. All a student needs to do is create an account and you can start connecting with our Alumni to access a range of opportunities and benefits.](https://pes.almaconnect.com/)
+[03Discovering our NewslettersThe Student Newsletter is your guide to what’s happening on campus and in the student community. Find out about PES events, leadership, career and the amazing achievements of your fellow PESU students!](https://pes.edu/newsletters/)
+
+Study at PES
+
+## Register for Admissions Now
 
 [Register for Admissions now](https://admissions.pes.edu/)
+[Admission & Eligibility Information](https://pes.edu/admissions/)
 
-### Study at PES
+---
 
-[Register for Admissions now](https://admissions.pes.edu/)
+## Contact Information
 
-### You may also be interested in
+**Emails:** admissions@pes.edu, Emailadmissions@pes.edu
 
-### Giving to PES
-
-The generous support from patrons like you has been instrumental in the remarkable growth of our university. Your continued contribution will play a vital role in transforming PES into a world-class university.
-
-### Staying in Touch
-
-Join Alumni Network: The PES website supports the alumni network. All a student needs to do is create an account and you can start connecting with our Alumni to access a range of opportunities and benefits.
-
-### Discovering our Newsletters
-
-The Student Newsletter is your guide to what’s happening on campus and in the student community. Find out about PES events, leadership, career and the amazing achievements of your fellow PESU students!
+**Phone:** 0801029729, 08010297297

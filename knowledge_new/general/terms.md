@@ -3,19 +3,23 @@ title: "Terms & Conditions"
 url: https://pes.edu/terms
 category: general
 breadcrumb: ""
-last_crawled: "2026-12-21T05:29:13.866996+05:30"
+last_crawled: "2026-12-22T08:00:50.071679+05:30"
 ---
 
-Programs
-All ProgramsInstitutes/ DepartmentsUndergraduatePostgraduateResearchExecutive EducationWIL ProgramFacultyLearning ToolsAcademic Calendar
+[Home](https://pes.edu/)
+/
+Terms & Conditions
+PES University
 
-### Terms & Conditions
+# Terms & Conditions
+
+---
 
 ### Services Offerred
 
 Duplicated transaction– We have taken every measure to prevent duplicate transactions. If a transaction is incorrectly shown twice on your statement, the amount will be credited back at the earliest.
 
-This website is used for dissemination of information regarding Online examination forPES Entrance Test. The website provides a service of Online Application for candidates to apply. The candidates must adhere to all the Norms and Regulations ofPES Entrance Testfor the purpose of application.
+This website is used for dissemination of information regarding Online examination for PES Entrance Test. The website provides a service of Online Application for candidates to apply. The candidates must adhere to all the Norms and Regulations of PES Entrance Test for the purpose of application.
 
 ### Terms & Conditions of Service
 
@@ -31,11 +35,11 @@ Rules Governing the application of candidates to PES through Internet:
 
 All rules and regulations applicable for application to PES will also apply to Online Application through the Internet.
 
-Candidates shall be chosen after clearing the online examination, as per existing regulations and norms ofPES Entrance Test” at all places.Confirmation of Submission on Application and Payment: Your application will be confirmed online, after you completely fill the Online Application Form & make payment of examination fee successfully. Further, the system will issue you a unique Transaction ID for future reference. We accept fee in various modes including credit/ debit card through payment gateway, netbanking through netbanking gateway. The Choice of Payment Mode lies with you. If any one of the mode is not functioning please try the other one available.
+Candidates shall be chosen after clearing the online examination, as per existing regulations and norms of PES Entrance Test” at all places.Confirmation of Submission on Application and Payment: Your application will be confirmed online, after you completely fill the Online Application Form & make payment of examination fee successfully. Further, the system will issue you a unique Transaction ID for future reference. We accept fee in various modes including credit/ debit card through payment gateway, netbanking through netbanking gateway. The Choice of Payment Mode lies with you. If any one of the mode is not functioning please try the other one available.
 
 Processing of Application is subject to realization of payment and the service charges (including Service Tax) from concerned Bank through the Payment Gateway. You will be responsible for all charges, fees, duties, taxes and assessments arising out of your use of this Website.
 
-After pressing the “Pay” button, if the “Payment processing output page” is not displayed on your monitor due to power failure or Internet link failure, you are also advised to contact PES, customer service desk atadmissionsupport@pes.eduor contact us between 9.30a.m.- 5.30p.m. Monday – Friday at8010 297 297
+After pressing the “Pay” button, if the “Payment processing output page” is not displayed on your monitor due to power failure or Internet link failure, you are also advised to contact PES, customer service desk atadmissionsupport@pes.eduor contact us between 9.30a.m.- 5.30p.m. Monday – Friday at 8010 297 297
 
 ### Your Obligations
 
@@ -65,11 +69,11 @@ Information Collection & Use:PES is the sole owner of the Personal Information c
 
 Data Collected from Registered Users:We need to collect Personal Information such as name, phone number, email address, state, and country in order for you to register for Services or to respond to your requests for information that you may submit to us through the Web Site. We use this information to process your requests, to administer the Services and to provide information to you relating to our Services. We use this information to analyze interest in the Web Site and to improve the information we make available through the Web Sites.
 
-Who can I ask if I have additional questions? :Do contact us atadmissionsupport@pes.eduor contact us between 9.30a.m.-5.30p.m. Monday – Friday at8010 297 297
+Who can I ask if I have additional questions? :Do contact us atadmissionsupport@pes.eduor contact us between 9.30a.m.-5.30p.m. Monday – Friday at 8010 297 297
 
 ### Refund and Cancellation Policy
 
-PES Entrance TestApplication fee:Once the transaction has been done successfully on PES website, no request for refund or cancellation will be entertained.
+PES Entrance Test Application fee:Once the transaction has been done successfully on PES website, no request for refund or cancellation will be entertained.
 
 Admission Processing Fee:This is completely non-refundable
 
@@ -78,6 +82,21 @@ Program Course Fee:Any refund here will be done as per current UGC refund norms 
 ### Anti-Ragging Policy
 
 Ragging is strictly prohibited in all forms – on campus and online.Any such behavior will lead to serious disciplinary action. We are committed to a safe, respectful, and inclusive environment for all. Report incidents without fear – your safety matters.
+
+Explore
+
+## You may also beinterested in
+
+**03**
+[01Giving to PESThe generous support from patrons like you has been instrumental in the remarkable growth of our university. Your continued contribution will play a vital role in transforming PES into a world-class university.](https://pes.edu/give/)
+[02Staying in TouchJoin Alumni Network: The PES website supports the alumni network. All a student needs to do is create an account and you can start connecting with our Alumni to access a range of opportunities and benefits.](https://pes.almaconnect.com/)
+[03Discovering our NewslettersThe Student Newsletter is your guide to what’s happening on campus and in the student community. Find out about PES events, leadership, career and the amazing achievements of your fellow PESU students!](https://pes.edu/newsletters/)
+
+Admissions Open
+
+## Are you ready to get started on your university journey?
+
+[Apply](https://admissions.pes.edu/)
 
 ---
 

@@ -3,96 +3,91 @@ title: "Parents"
 url: https://pes.edu/parents
 category: general
 breadcrumb: ""
-last_crawled: "2026-12-21T05:27:57.832148+05:30"
+last_crawled: "2026-12-22T07:54:31.231246+05:30"
 ---
 
-### Parents
+[Home](https://pes.edu/)
+/
+Parents
+PES University
+
+# Parents
 
 Parents and guardians are key stakeholders in our students’ journeys and we welcome their support and involvement.
 
-### Are you ready to get started on your university journey?
+Are you ready to get started on your university journey?
 
 [Apply now](https://admissions.pes.edu/)
+[Play the message](https://youtu.be/tYgv7fnHlo0)
 
-### Are you ready to get started on your university journey?
+A message for parents
 
-[Contact Us](https://admissions.pes.edu)
+### Hear a message for parents of prospective students from our Chancellor,Prof Jawahar Doreswamy
 
-### Parents
+**Prof Jawahar Doreswamy**
+Chancellor, PES University
+Watch the message
 
-Parents and guardians are key stakeholders in our students’ journeys and we welcome their support and involvement.
+For parents
 
-### Hear a message for parents of prospective students from our Chancellor, Prof Jawahar Doreswamy
+## QuickLinks
 
-### Quick Links
+Everything you need to support your child’s journey at PES, in one place.
 
-- Academic
-
+[Academic](https://pes.edu/academics/)
 - Faculty
 - Undergraduate Programs
 - Postgraduate Programs
 
-- Fee & Scholarships
-
-- Fee Details
-- Scholarships
-
-- Admissions
-
+[Admissions](https://pes.edu/admissions/)
 - Register for Admissions now
 - PES Entrance Process
 - Important Dates
 - Qualifying Exams
 - Documents Needed
 
-- Accommodation & Transport
+[Fee & Scholarships](https://pes.edu/fee/)
+- Fee Details
+- Scholarships
 
+[Accommodation & Transport](https://pes.edu/hostel/)
 - Accommodation
 - Transportation
 
-- Placements
-
+[Placements](https://pes.edu/placements/)
 - Career Services
 
-- Campuses
-
+[Campuses](https://pes.edu/campuses/)
 - Our Campuses
 - Campus Life
-
 - FAQs
 
-### Study at PES
+Contact Us
 
-[Register for Admissions Now](https://admissions.pes.edu/)
-
-### Contact Us
+## Still havequestions?
 
 Still have questions? Read ourFAQsor contact us:
 
-##### Ring Road Campus /Electronic City Campus:
+[Read the FAQs](https://pes.edu/faqs/)
+[Call usRing Road Campus /Electronic City Campus080-10-297297](tel:+918010297297)
+[Call usHanumanthanagarCampus+91 80 22429391](tel:+918022429391)
+Explore
 
-080-10-297297
+## You may also beinterested in
 
-##### HanumanthanagarCampus:
+**03**
+[01Giving to PESThe generous support from patrons like you has been instrumental in the remarkable growth of our university. Your continued contribution will play a vital role in transforming PES into a world-class university.](https://pes.edu/give/)
+[02Staying in TouchJoin Alumni Network: The PES website supports the alumni network. All a student needs to do is create an account and you can start connecting with our Alumni to access a range of opportunities and benefits.](https://pes.almaconnect.com/)
+[03Discovering our NewslettersThe Student Newsletter is your guide to what’s happening on campus and in the student community. Find out about PES events, leadership, career and the amazing achievements of your fellow PESU students!](https://pes.edu/newsletters/)
 
-+91 80 22429391
+Admissions Open
 
-### You may also be interested in
+## Are you ready to get started on your university journey?
 
-### Giving to PES
-
-The generous support from patrons like you has been instrumental in the remarkable growth of our university. Your continued contribution will play a vital role in transforming PES into a world-class university.
-
-### Staying in Touch
-
-Join Alumni Network: The PES website supports the alumni network. All a student needs to do is create an account and you can start connecting with our Alumni to access a range of opportunities and benefits.
-
-### Discovering our Newsletters
-
-The Student Newsletter is your guide to what’s happening on campus and in the student community. Find out about PES events, leadership, career and the amazing achievements of your fellow PESU students!
+[Apply](https://admissions.pes.edu/)
 
 ---
 
 ## Contact Information
 
-**Phone:** +918022429391, 0801029729
+**Phone:** +918010297297, 0801029729, +918022429391

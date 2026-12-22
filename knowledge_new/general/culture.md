@@ -3,82 +3,71 @@ title: "Art & Culture"
 url: https://pes.edu/culture
 category: general
 breadcrumb: ""
-last_crawled: "2026-12-21T05:23:37.529492+05:30"
+last_crawled: "2026-12-22T07:52:19.229766+05:30"
 ---
 
+Campus Life OverviewArt & CultureSports & AthleticsScience & TechClubs & ActivitiesSocial ImpactNewslettersCampusesEvents(opens in a new tab)News(opens in a new tab)
+Art & Culture
+[Campus Life Overview](https://pes.edu/campus-life/)
+[Art & Culture](https://pes.edu/culture/)
+[Sports & Athletics](https://pes.edu/sports/)
+[Science & Tech](https://pes.edu/tech/)
+[Clubs & Activities](https://pes.edu/clubs/)
+[Social Impact](https://pes.edu/impact/)
+[Newsletters](https://pes.edu/newsletters/)
+[Campuses](https://pes.edu/campuses/)
+[Events(opens in a new tab)](https://events.pes.edu/)
+[News(opens in a new tab)](https://news.pes.edu/)
+[Home](https://pes.edu/)
+/
+[Campus Life](https://pes.edu/campus-life/)
+/
+Art & Culture
+Hero
 Campus Life
-Art & CultureSports & AthleticsScience & TechClubs & ActivitiesSocial ImpactNewslettersCampuses
 
-### Art & Culture
+# Art & Culture
 
 Promoting creativity and self-expression for an enriching college experience
 
-### Art & Culture
+Life at PES
+Campus Life
 
-Our wide range of art and cultural activities promote creativity, self-expression and provide for an enriching college experience.
+## Life at PES
 
-### Sports & Athletics
+[Art & CultureOur wide range of art and cultural activities promote creativity, self-expression and provide for an enriching college experience.](https://pes.edu/culture/)
+[Sports & AthleticsWith state-of-the-art facilities and trained coaches, students can stay physically fit, engage in various sports and complete at different levels.](https://pes.edu/sports/)
+[Science & TechnologyOur tech labs are a great way for students to apply their knowledge, actually build things and stay up-to-date with the latest developments.](https://pes.edu/tech/)
+[Social ImpactBy participating in our many social impact initiatives, students can contribute to society while developing valuable skills in, teamwork and problem-solving.](https://pes.edu/impact/)
+[Clubs & OrganisationsOur many clubs give students the opportunity to explore their passions, develop new skills and form communities of like-minded individuals.](https://pes.edu/clubs/)
+[NewsletterExplore FYI , our monthly student-written newsletter, for a glimpse into life at PES—covering campus events, student stories, and more.](https://pes.edu/newsletters/)
+Mascot
+![Jago – PES mascot](https://pes.edu/static/app/img/campuslife/jago.jpg?v=1797832943)
 
-With state-of-the-art facilities and trained coaches, students can stay physically fit, engage in various sports and complete at different levels.
-
-### Science & Technology
-
-Our tech labs are a great way for students to apply their knowledge, actually build things and stay up-to-date with the latest developments.
-
-### Social Impact
-
-By participating in our many social impact initiatives, students can contribute to society while developing valuable skills in, teamwork and problem-solving.
-
-### Clubs & Organisations
-
-Our many clubs give students the opportunity to explore their passions, develop new skills and form communities of like-minded individuals.
-
-### Newsletter
-
-Explore FYI, our monthly student-written newsletter, for a glimpse into life at PES—covering campus events, student stories, and more.
-
-- Art & Culture
-- Sports & Athletics
-- Science & Tech
-- Clubs & Activities
-- Social Impact
-- Newsletters
-- Campuses
-
-### Meet Our Mascot
+## Meet Our Mascot
 
 Our friendly PES mascot, Jago, is always ready to cheer on teams
 
 [Learn more](https://pes.edu/jago/)
+Campuses
+Campuses
 
-### Meet Our Mascot
-
-### Our friendly PES mascot, Jago, is always ready to cheer on teams
-
-[More](https://pes.edu/jago/)
-
-### Our Campuses
+## Our Campuses
 
 PES has four Bengaluru-based campuses and two in Andhra Pradesh. While each campus is self-contained with excellent infrastructure, this means easier commutes as well as a wider range of opportunities for internships and industry collaborations, enabling students to gain practical experience and exposure to real-world scenarios.
 
-- PES UniversityPES UniversityRR Campus, Banashankari
-- PES UniversityPES UniversityEC Campus, Electronic City
-- PES UniversityPES UniversityHanumanth Nagar Campus
-- PES IMSRPES IMSRKuppam, Andhra Pradesh
-- The Amaatra AcademyThe Amaatra AcademyOff Sarjapur Road
-- PES Public SchoolPES Public SchoolChittoor, Andhra Pradesh
-- SSM Public SchoolSSM Public SchoolBanashankari, Bengaluru
+[PES UniversityRR Campus, Banashankaripes.edu](https://pes.edu/)
+[PES UniversityEC Campus, Electronic Cityeccampus.pes.edu](https://eccampus.pes.edu/)
+[PES UniversityHanumanth Nagar Campushncampus.pes.edu](https://hncampus.pes.edu/)
+[PES IMSRKuppam, Andhra Pradeshpesimsr.pes.edu](https://pesimsr.pes.edu/)
+[The Amaatra AcademyOff Sarjapur Roadamaatra.pes.edu](https://amaatra.pes.edu/)
+[PES Public SchoolChittoor, Andhra Pradeshpespublicschool.com](https://pespublicschool.com/)
+[SSM Public SchoolBanashankari, Bengalurussm.school](https://ssm.school/)
+Explore
 
-### You may also be interested in
+## You may also beinterested in
 
-### Giving to PES
-
-The generous support from patrons like you has been instrumental in the remarkable growth of our university. Your continued contribution will play a vital role in transforming PES into a world-class university.
-
-### Staying in Touch
-
-Join Alumni Network: The PES website supports the alumni network. All a student needs to do is create an account and you can start connecting with our Alumni to access a range of opportunities and benefits.
-
-### Discovering our Newsletters
-
-The Student Newsletter is your guide to what’s happening on campus and in the student community. Find out about PES events, leadership, career and the amazing achievements of your fellow PESU students!
+**03**
+[01Giving to PESThe generous support from patrons like you has been instrumental in the remarkable growth of our university. Your continued contribution will play a vital role in transforming PES into a world-class university.](https://pes.edu/give/)
+[02Staying in TouchJoin Alumni Network: The PES website supports the alumni network. All a student needs to do is create an account and you can start connecting with our Alumni to access a range of opportunities and benefits.](https://pes.almaconnect.com/)
+[03Discovering our NewslettersThe Student Newsletter is your guide to what’s happening on campus and in the student community. Find out about PES events, leadership, career and the amazing achievements of your fellow PESU students!](https://pes.edu/newsletters/)

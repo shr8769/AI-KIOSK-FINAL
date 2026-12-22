@@ -3,13 +3,17 @@ title: "Internal Committee"
 url: https://pes.edu/committee
 category: general
 breadcrumb: ""
-last_crawled: "2026-12-21T05:25:32.821909+05:30"
+last_crawled: "2026-12-22T07:57:47.120181+05:30"
 ---
 
-Programs
-All ProgramsInstitutes/ DepartmentsUndergraduatePostgraduateResearchExecutive EducationWIL ProgramFacultyLearning ToolsAcademic Calendar
+[Home](https://pes.edu/)
+/
+Internal Committee
+PES University
 
-### Internal Committee
+# Internal Committee
+
+---
 
 ### Members of Internal Committee
 
@@ -73,8 +77,23 @@ Prevention, prohibition and redressal of sexual harassment of women employees an
 
 PESU ICC guidelines
 
+Explore
+
+## You may also beinterested in
+
+**03**
+[01Giving to PESThe generous support from patrons like you has been instrumental in the remarkable growth of our university. Your continued contribution will play a vital role in transforming PES into a world-class university.](https://pes.edu/give/)
+[02Staying in TouchJoin Alumni Network: The PES website supports the alumni network. All a student needs to do is create an account and you can start connecting with our Alumni to access a range of opportunities and benefits.](https://pes.almaconnect.com/)
+[03Discovering our NewslettersThe Student Newsletter is your guide to what’s happening on campus and in the student community. Find out about PES events, leadership, career and the amazing achievements of your fellow PESU students!](https://pes.edu/newsletters/)
+
+Admissions Open
+
+## Are you ready to get started on your university journey?
+
+[Apply](https://admissions.pes.edu/)
+
 ---
 
 ## Contact Information
 
-**Emails:** chandvinishekar@gmail.com, 168@pesu.pes.edu, psychiatry@pesuimsr.pes.edu, nanitha@pes.edu, ankitapandey@pes.edu, pesuicmember@pes.edu, sajeevnair@pes.edu, jayshreenadig@pes.edu, poojaagarwal@pes.edu, reka.disha@gmail.com
+**Emails:** chandvinishekar@gmail.com, psychiatry@pesuimsr.pes.edu, pesuicmember@pes.edu, nanitha@pes.edu, reka.disha@gmail.com, sajeevnair@pes.edu, poojaagarwal@pes.edu, ankitapandey@pes.edu, jayshreenadig@pes.edu, 168@pesu.pes.edu

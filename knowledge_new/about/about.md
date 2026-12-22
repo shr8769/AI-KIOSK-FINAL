@@ -1,136 +1,94 @@
 ---
-title: "About Us"
+title: "About"
 url: https://pes.edu/about
 category: about
 breadcrumb: ""
-last_crawled: "2026-12-21T05:19:25.535778+05:30"
+last_crawled: "2026-12-22T08:02:05.673242+05:30"
 ---
 
+About UsHistoryLeadershipThe PES WayFacultyInfrastructureGiving to PESWork With Us
+About Us
+[About Us](https://pes.edu/about/)
+[History](https://pes.edu/history/)
+[Leadership](https://pes.edu/leadership/)
+[The PES Way](https://pes.edu/pesway/)
+[Faculty](https://pes.edu/faculty/)
+[Infrastructure](https://pes.edu/infrastructure/)
+[Giving to PES](https://pes.edu/give/)
+[Work With Us](https://pes.edu/careers/)
+[Home](https://pes.edu/)
+/
 About
-The PES WayHistoryLeadershipFacultyInfrastructure
+About
 
-### About
+# 50 Years of Navigatingthe Real World
 
 PES is among the country’s leading teaching and research universities, with more than a 50 year history of innovation and all-round student development
-
-### Are you ready to get started on your university journey?
 
 [Apply](https://admissions.pes.edu/)
-
-### Admissions 2025 Open
-
-[Learn More](https://admissions.pes.edu/)
-
-### About
-
-PES is among the country’s leading teaching and research universities, with more than a 50 year history of innovation and all-round student development
-
-### 50 Years of Navigating the Real World
-
+[The PES Way](https://pes.edu/pesway/)
+**1973**
 Established
-
-# 1973
-
+**25,000+**
 Current Students
-
-# 25,000+
-
+**6**
 Number of Campues
+![PES University – 50 Years of Navigating the Real World](https://pes.edu/static/app/img/about/globe.png?v=1797832943)
+Our Vision
 
-# 6
-
-- The PES Way
-- History
-- Leadership
-- Faculty
-- Infrastructure
-
-### 50 Years of Navigating the Real World
-
-Established
-
-# 1973
-
-Current Students
-
-# 25,000+
-
-Number of Campues
-
-# 6
-
-### Our Vision
+### Our vision is to be a transformative institution that equips students to navigate the complexities of the real world, by guiding them to find their own true north and unlocking their full potential.
 
 To create professionally superior and ethically strong global workforce.
+Our Values
 
-### Our Values
+## Perseverance  ·  Excellence  ·  Service
 
-Perseverance
-Excellence
-Service
+01
 
-### Our Vision
+### Perseverance
 
-Our vision is to be a transformative institution that equips students to navigate the complexities of the real world, by guiding them to find their own true north and unlocking their full potential.
+02
 
-### Our Values
+### Excellence
 
-Perseverance
+03
 
-Excellence
+### Service
 
-Service
+![PES University campus](https://pes.edu/static/app/img/research/about/rrcampus.jpg?v=1797832943)
+The PES Way
 
-### The PES Way
-
-Our dynamic learning environment is anchored by our values along with strong, practical frameworks developed over decades of experience
-
-[Learn More](https://pes.edu/about/the-pes-way/)
-
-### The PES Way
+## The PES Way
 
 Our dynamic learning environment is anchored by our values along with strong, practical frameworks developed over decades of experience
 
-[Learn More](https://pes.edu/about/the-pes-way/)
+[Learn More](https://pes.edu/pesway/)
+About
 
-### History
+## History, Leadership & Infrastructure
 
-We were founded as the People’s Education Society in 1973 to help students in need
+[01HistoryWe were founded as the People’s Education Society in 1973 to help students in needHistory](https://pes.edu/history/)
+[02LeadershipOur founders and our leadership bring vast collective experience in higher education and healthcareLeadership](https://pes.edu/leadership/)
+[03InfrastructureWe continuously invests in our state-of-the-art infrastructure, enabling students to thrive academically, athletically, and creativelyInfrastructure](https://pes.edu/infrastructure/)
+Faculty Stories
 
-### Leadership
+## Meet our Faculty
 
-Our founders and our leadership bring vast collective experience in higher education and healthcare
+[01Video storyDr. Shailashree HaridasDean, Faculty of Management & CommerceWatch the story](https://www.youtube.com/watch?v=HGjKo_4UqSM)
+[02Video storyDr. V KrishnaDean, Student AffairsWatch the story](https://www.youtube.com/watch?v=THPXIXh9Sr0)
+[03Video storyDr. Shylaja S SDirector of Cloud Computing & Big Data (CCBD), Centre for Data Sciences & Applied Machine Learning (CDSAML)Watch the story](https://www.youtube.com/watch?v=FYQyNdCQ1Mo)
+Explore
 
-### Infrastructure
+## You may also beinterested in
 
-We continuously invests in our state-of-the-art infrastructure, enabling students to thrive academically, athletically, and creatively
+**03**
+[01Giving to PESThe generous support from patrons like you has been instrumental in the remarkable growth of our university. Your continued contribution will play a vital role in transforming PES into a world-class university.](https://pes.edu/give/)
+[02Staying in TouchJoin Alumni Network: The PES website supports the alumni network. All a student needs to do is create an account and you can start connecting with our Alumni to access a range of opportunities and benefits.](https://pes.almaconnect.com/)
+[03Discovering our NewslettersThe Student Newsletter is your guide to what’s happening on campus and in the student community. Find out about PES events, leadership, career and the amazing achievements of your fellow PESU students!](https://pes.edu/newsletters/)
 
-### Faculty Stories
+Admissions Open
 
-Meet our Faculty
+## Are you ready to get started on your university journey?
 
-### Dr. Shailashree Haridas
-
-Dean, Faculty of Management & Commerce
-
-### Dr. V Krishna
-
-Dean, Student Affairs
-
-### Dr. Shylaja S S
-
-Director of Cloud Computing & Big Data (CCBD), Centre for Data Sciences & Applied Machine Learning (CDSAML)
-
-### You may also be interested in
-
-### Giving to PES
-
-The generous support from patrons like you has been instrumental in the remarkable growth of our university. Your continued contribution will play a vital role in transforming PES into a world-class university.
-
-### Staying in Touch
-
-Join Alumni Network: The PES website supports the alumni network. All a student needs to do is create an account and you can start connecting with our Alumni to access a range of opportunities and benefits.
-
-### Discovering our Newsletters
-
-The Student Newsletter is your guide to what’s happening on campus and in the student community. Find out about PES events, leadership, career and the amazing achievements of your fellow PESU students!
+[Apply](https://admissions.pes.edu/)
+[Learn More](https://admissions.pes.edu/)

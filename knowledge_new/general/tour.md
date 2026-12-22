@@ -1,17 +1,37 @@
 ---
-title: "Campus Tour"
+title: "Welcome to PES University Campus Tour"
 url: https://pes.edu/tour
 category: general
 breadcrumb: ""
-last_crawled: "2026-12-21T05:30:08.905924+05:30"
+last_crawled: "2026-12-22T08:01:57.553821+05:30"
 ---
 
+PES Entrance Process(opens in a new tab)Eligibility & OverviewQualifying ExamsProgram IntakeFee DetailsImportant DatesDocuments RequiredScholarshipsLoyalty ProgramTransportationHostelFAQs
+PES Entrance Process  (opens in a new tab)
+[PES Entrance Process(opens in a new tab)](https://admissions.pes.edu/)
+[Eligibility & Overview](https://pes.edu/admissions/)
+[Qualifying Exams](https://pes.edu/exams/)
+[Program Intake](https://pes.edu/intake/)
+[Fee Details](https://pes.edu/fee/)
+[Important Dates](https://pes.edu/important-dates/)
+[Documents Required](https://pes.edu/docs/)
+[Scholarships](https://pes.edu/scholarships/)
+[Loyalty Program](https://pes.edu/loyalty/)
+[Transportation](https://pes.edu/transportation/)
+[Hostel](https://pes.edu/hostel/)
+[FAQs](https://pes.edu/faqs/)
+[Home](https://pes.edu/)
+/
+[Admissions](https://pes.edu/admissions/)
+/
+Welcome to PES University Campus Tour
 Admissions
-PES Entrance ProcessEligibility & OverviewQualifying ExamsProgram IntakeFee DetailsImportant DatesDocuments RequiredScholarshipsLoyalty ProgramTransportationHostelCampus TourFAQsDownload Brochure
 
-### Welcome to PES University Campus Tour
+# Welcome to PES University Campus Tour
 
 Discover what makes PES University one of India’s most vibrant learning destinations. Our campuses are designed to inspire innovation, collaboration, and holistic growth.
+
+---
 
 ### Why Take a PES Campus Tour?
 
@@ -32,38 +52,27 @@ Discover what makes PES University one of India’s most vibrant learning destin
 Ready to experience PES University in person?Schedule your visit today!
 
 [Book Now](https://www.pesuacademy.com/Academy/CampusTour)
-- PES Entrance Process
-- Eligibility & Overview
-- Qualifying Exams
-- Program Intake
-- Fee Details
-- Important Dates
-- Documents Required
-- Scholarships
-- Loyalty Program
-- Transportation
-- Hostel
-- Campus Tour
-- FAQs
+For Admissions
+[080-10-297297](tel:08010297297)
+[Apply](https://admissions.pes.edu/)
+[Contact](https://pes.edu/contact/)
+Explore
 
-Orange Separator
-Brochure Link
-[Download Brochure](https://drive.google.com/uc?export=download&id=1rAaNRrWXTk2-x9LHGLkrh_-yBbPAzypL)
+## You may also beinterested in
 
-### Study at PES
+**03**
+[01Giving to PESThe generous support from patrons like you has been instrumental in the remarkable growth of our university. Your continued contribution will play a vital role in transforming PES into a world-class university.](https://pes.edu/give/)
+[02Staying in TouchJoin Alumni Network: The PES website supports the alumni network. All a student needs to do is create an account and you can start connecting with our Alumni to access a range of opportunities and benefits.](https://pes.almaconnect.com/)
+[03Discovering our NewslettersThe Student Newsletter is your guide to what’s happening on campus and in the student community. Find out about PES events, leadership, career and the amazing achievements of your fellow PESU students!](https://pes.edu/newsletters/)
 
-[Register for Admissions Now](https://admissions.pes.edu/)
+Admissions Open
 
-### You may also be interested in
+## Are you ready to get started on your university journey?
 
-### Giving to PES
+[Apply](https://admissions.pes.edu/)
 
-The generous support from patrons like you has been instrumental in the remarkable growth of our university. Your continued contribution will play a vital role in transforming PES into a world-class university.
+---
 
-### Staying in Touch
+## Contact Information
 
-Join Alumni Network: The PES website supports the alumni network. All a student needs to do is create an account and you can start connecting with our Alumni to access a range of opportunities and benefits.
-
-### Discovering our Newsletters
-
-The Student Newsletter is your guide to what’s happening on campus and in the student community. Find out about PES events, leadership, career and the amazing achievements of your fellow PESU students!
+**Phone:** 0801029729, 08010297297

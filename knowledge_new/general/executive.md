@@ -3,54 +3,59 @@ title: "Executive Education"
 url: https://pes.edu/executive
 category: general
 breadcrumb: ""
-last_crawled: "2026-12-21T05:29:32.410913+05:30"
+last_crawled: "2026-12-22T07:58:02.483938+05:30"
 ---
 
-Programs
-All ProgramsInstitutes/ DepartmentsUndergraduatePostgraduateResearchExecutive EducationWIL ProgramFacultyLearning ToolsAcademic Calendar
+All ProgramsUndergraduatePostgraduateResearch ProgramsAcademics OverviewInstitutes & DepartmentsExecutive EducationWIL ProgramFacultyLearning ToolsAcademic Calendar
+Executive Education
+[All Programs](https://pes.edu/programs/)
+[Undergraduate](https://pes.edu/undergraduate/)
+[Postgraduate](https://pes.edu/postgraduate/)
+[Research Programs](https://pes.edu/research/)
+[Academics Overview](https://pes.edu/academics/)
+[Institutes & Departments](https://pes.edu/departments/)
+[Executive Education](https://pes.edu/executive/)
+[WIL Program](https://pes.edu/wilp/)
+[Faculty](https://pes.edu/faculty/)
+[Learning Tools](https://pes.edu/tools/)
+[Academic Calendar](https://pes.edu/calendar/)
+[Home](https://pes.edu/)
+/
+[Academics](https://pes.edu/academics/)
+/
+Executive Education
+Academics
 
-### Executive Education
+# Executive Education
 
 Our executive education programs allow professionals to upskill and stay relevant, without interrupting their careers
 
 ### Programs
 
-- Executive M.Tech in Cyber and Data Security
-- Executive M.Tech in Data Science and Artificial Intelligence
-- Executive M.Tech in VLSI Design
-- Executive MBA
+4 Programs
+[Executive M.Tech in Cyber and Data Security](https://pes.edu/masters-in-cyber-security-pes.html)
+[Executive M.Tech in Data Science and Artificial Intelligence](https://pes.edu/masters-in-data-science-pes.html)
+[Executive M.Tech in VLSI Design](https://pes.edu/mtech-in-vlsi-design/)
+[Executive MBA](https://pes.edu/pes-executive-mba.html)
+Admissions
 
-- All Programs
-- Institutes/ Departments
-- Undergraduate
-- Postgraduate
-- Research
-- Executive Education
-- WIL Program
-- Faculty
-- Learning Tools
-- Academic Calendar
-
-### How to apply
+## How to apply
 
 See the eligibility criteria and important information for our programs
 
 [Learn more](https://pes.edu/admissions/)
+[Study at PESAdmissions OpenRegister for Admissions Now](https://admissions.pes.edu/)
+Explore
 
-### Study at PES
+## You may also beinterested in
 
-[Register for Admissions Now](https://admissions.pes.edu/)
+**03**
+[01Giving to PESThe generous support from patrons like you has been instrumental in the remarkable growth of our university. Your continued contribution will play a vital role in transforming PES into a world-class university.](https://pes.edu/give/)
+[02Staying in TouchJoin Alumni Network: The PES website supports the alumni network. All a student needs to do is create an account and you can start connecting with our Alumni to access a range of opportunities and benefits.](https://pes.almaconnect.com/)
+[03Discovering our NewslettersThe Student Newsletter is your guide to what’s happening on campus and in the student community. Find out about PES events, leadership, career and the amazing achievements of your fellow PESU students!](https://pes.edu/newsletters/)
 
-### You may also be interested in
+Admissions Open
 
-### Giving to PES
+## Are you ready to get started on your university journey?
 
-The generous support from patrons like you has been instrumental in the remarkable growth of our university. Your continued contribution will play a vital role in transforming PES into a world-class university.
-
-### Staying in Touch
-
-Join Alumni Network: The PES website supports the alumni network. All a student needs to do is create an account and you can start connecting with our Alumni to access a range of opportunities and benefits.
-
-### Discovering our Newsletters
-
-The Student Newsletter is your guide to what’s happening on campus and in the student community. Find out about PES events, leadership, career and the amazing achievements of your fellow PESU students!
+[Apply](https://admissions.pes.edu/)

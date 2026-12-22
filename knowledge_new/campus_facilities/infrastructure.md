@@ -3,68 +3,80 @@ title: "Infrastructure"
 url: https://pes.edu/infrastructure
 category: campus_facilities
 breadcrumb: ""
-last_crawled: "2026-12-21T05:29:23.262327+05:30"
+last_crawled: "2026-12-22T07:54:14.887305+05:30"
 ---
 
+About UsHistoryLeadershipThe PES WayFacultyInfrastructureGiving to PESWork With Us
+Infrastructure
+[About Us](https://pes.edu/about/)
+[History](https://pes.edu/history/)
+[Leadership](https://pes.edu/leadership/)
+[The PES Way](https://pes.edu/pesway/)
+[Faculty](https://pes.edu/faculty/)
+[Infrastructure](https://pes.edu/infrastructure/)
+[Giving to PES](https://pes.edu/give/)
+[Work With Us](https://pes.edu/careers/)
+[Home](https://pes.edu/)
+/
+[About](https://pes.edu/about/)
+/
+Infrastructure
 About
-The PES WayHistoryLeadershipFacultyInfrastructure
 
-### Infrastructure
+# Infrastructure
 
-### Developed in response to student and faculty needs, our infrastructure ensures that there are no boundaries between the discovery, transfer and application of knowledge.
+============ INTRO ============
 
-- The PES Way
-- History
-- Leadership
-- Faculty
-- Infrastructure
+Our infrastructure
 
-### Our Campuses
+## Developed in response to student and faculty needs, our infrastructure ensures that there areno boundariesbetween the discovery, transfer and application of knowledge.
+
+Our CampusesResearch LabsStudent AccommodationArt on campus
+**4**
+Bengaluru-based campuses
+**2**
+campuses in Andhra Pradesh
+============ CAMPUSES: carousel from the home page (app/js/campus-carousel.js) on the infra-bg photo ============
+
+Campuses
+
+## Our Campuses
 
 PES has four Bengaluru-based campuses and two in Andhra Pradesh. While each campus is self-contained with excellent infrastructure, this means easier commutes as well as a wider range of opportunities for internships and industry collaborations, enabling students to gain practical experience and exposure to real-world scenarios.
 
-- PES UniversityPES UniversityRR Campus, Banashankari
-- PES UniversityPES UniversityEC Campus, Electronic City
-- PES UniversityPES UniversityHanumanth Nagar Campus
-- PES IMSRPES IMSRKuppam, Andhra Pradesh
-- The Amaatra AcademyThe Amaatra AcademyOff Sarjapur Road
-- PES Public SchoolPES Public SchoolChittoor, Andhra Pradesh
-- SSM Public SchoolSSM Public SchoolBanashankari, Bengaluru
+[PES UniversityRR Campus, Banashankaripes.edu](https://pes.edu/)
+[PES UniversityEC Campus, Electronic Cityeccampus.pes.edu](https://eccampus.pes.edu/)
+[PES UniversityHanumanth Nagar Campushncampus.pes.edu](https://hncampus.pes.edu/)
+[PES IMSRKuppam, Andhra Pradeshpesimsr.pes.edu](https://pesimsr.pes.edu/)
+[The Amaatra AcademyOff Sarjapur Roadamaatra.pes.edu](https://amaatra.pes.edu/)
+[PES Public SchoolChittoor, Andhra Pradeshpespublicschool.com](https://pespublicschool.com/)
+[SSM Public SchoolBanashankari, Bengalurussm.school](https://ssm.school/)
+============ FACILITIES ============
 
-### Research Labs
+Facilities
 
-We aim to push the boundaries of knowledge across diverse disciplines, to help solve challenges in the real world.
+## Explore our facilities
 
-### Student Accomodation
+[01Research LabsWe aim to push the boundaries of knowledge across diverse disciplines, to help solve challenges in the real world.research.pes.edu](https://research.pes.edu/)
+[02Student AccomodationState of the art accommodation facility for the students.Hostel](https://pes.edu/hostel/)
+[03Art on campusPromoting creativity and self-expression for an enriching college experience.Art & Culture](https://pes.edu/culture/)
 
-State of the art accommodation facility for the students.
-
-### Art on campus
-
-Promoting creativity and self-expression for an enriching college experience.
-
-### Meet Our Mascot
+## Meet Our Mascot
 
 Our friendly PES mascot, Jago, is always ready to cheer on teams
 
 [Learn more](https://pes.edu/jago/)
+Explore
 
-### Meet Our Mascot
+## You may also beinterested in
 
-### Our friendly PES mascot, Jago, is always ready to cheer on teams
+**03**
+[01Giving to PESThe generous support from patrons like you has been instrumental in the remarkable growth of our university. Your continued contribution will play a vital role in transforming PES into a world-class university.](https://pes.edu/give/)
+[02Staying in TouchJoin Alumni Network: The PES website supports the alumni network. All a student needs to do is create an account and you can start connecting with our Alumni to access a range of opportunities and benefits.](https://pes.almaconnect.com/)
+[03Discovering our NewslettersThe Student Newsletter is your guide to what’s happening on campus and in the student community. Find out about PES events, leadership, career and the amazing achievements of your fellow PESU students!](https://pes.edu/newsletters/)
 
-[More](https://pes.edu/jago/)
+Admissions Open
 
-### You may also be interested in
+## Are you ready to get started on your university journey?
 
-### Giving to PES
-
-The generous support from patrons like you has been instrumental in the remarkable growth of our university. Your continued contribution will play a vital role in transforming PES into a world-class university.
-
-### Staying in Touch
-
-Join Alumni Network: The PES website supports the alumni network. All a student needs to do is create an account and you can start connecting with our Alumni to access a range of opportunities and benefits.
-
-### Discovering our Newsletters
-
-The Student Newsletter is your guide to what’s happening on campus and in the student community. Find out about PES events, leadership, career and the amazing achievements of your fellow PESU students!
+[Apply](https://admissions.pes.edu/)
