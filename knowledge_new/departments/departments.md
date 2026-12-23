@@ -3,7 +3,7 @@ title: "Departments"
 url: https://pes.edu/departments
 category: departments
 breadcrumb: ""
-last_crawled: "2026-12-22T07:57:11.648813+05:30"
+last_crawled: "2026-12-23T06:21:02.490456+05:30"
 ---
 
 All ProgramsUndergraduatePostgraduateResearch ProgramsAcademics OverviewInstitutes & DepartmentsExecutive EducationWIL ProgramFacultyLearning ToolsAcademic Calendar

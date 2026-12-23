@@ -3,7 +3,7 @@ title: "Important Info"
 url: https://pes.edu/important
 category: general
 breadcrumb: ""
-last_crawled: "2026-12-22T07:55:03.809675+05:30"
+last_crawled: "2026-12-23T06:14:43.010203+05:30"
 ---
 
 [All Programs](https://pes.edu/programs/)

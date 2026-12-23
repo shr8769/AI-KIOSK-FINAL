@@ -3,7 +3,7 @@ title: "PESUIMSR | PES UNIVERSITY INSTITUTE OF MEDICAL SCIENCES & RESEARCH"
 url: https://pesuimsr.pes.edu/
 category: general
 breadcrumb: ""
-last_crawled: "2026-12-22T08:03:03.304243+05:30"
+last_crawled: "2026-12-23T06:21:36.375998+05:30"
 ---
 
 PG Medical Admissions 2026–27 Open

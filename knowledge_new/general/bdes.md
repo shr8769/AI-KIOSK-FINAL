@@ -3,7 +3,7 @@ title: "Bachelor of Design (B.Des)"
 url: https://pes.edu/bdes
 category: general
 breadcrumb: ""
-last_crawled: "2026-12-22T07:57:30.943213+05:30"
+last_crawled: "2026-12-23T06:15:57.306747+05:30"
 ---
 
 All ProgramsUndergraduatePostgraduateResearch ProgramsAcademics OverviewInstitutes & DepartmentsExecutive EducationWIL ProgramFacultyLearning ToolsAcademic Calendar

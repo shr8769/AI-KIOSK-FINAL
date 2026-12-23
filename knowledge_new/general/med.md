@@ -3,7 +3,7 @@ title: "MD / MS Admissions 2026–27 – PES University Institute of Medical Sci
 url: https://campaigns.pes.edu/med
 category: general
 breadcrumb: ""
-last_crawled: "2026-12-22T07:59:11.045576+05:30"
+last_crawled: "2026-12-23T06:20:39.886143+05:30"
 ---
 
 PG Medical Admissions 2026–27 Open

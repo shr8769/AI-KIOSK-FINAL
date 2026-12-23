@@ -3,7 +3,7 @@ title: "Welcome to PES University Campus Tour"
 url: https://pes.edu/tour
 category: general
 breadcrumb: ""
-last_crawled: "2026-12-22T08:01:57.553821+05:30"
+last_crawled: "2026-12-23T06:14:29.710546+05:30"
 ---
 
 PES Entrance Process(opens in a new tab)Eligibility & OverviewQualifying ExamsProgram IntakeFee DetailsImportant DatesDocuments RequiredScholarshipsLoyalty ProgramTransportationHostelFAQs
