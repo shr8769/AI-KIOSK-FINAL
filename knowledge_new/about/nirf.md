@@ -3,7 +3,7 @@ title: "NIRF"
 url: https://pes.edu/nirf
 category: about
 breadcrumb: ""
-last_crawled: "2026-12-23T06:11:14.773474+05:30"
+last_crawled: "2026-12-24T06:15:53.343054+05:30"
 ---
 
 NAAC OverviewIQACAQARAccreditation OutcomesSelf Study ReportNIRF

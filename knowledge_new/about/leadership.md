@@ -3,7 +3,7 @@ title: "Leadership"
 url: https://pes.edu/leadership
 category: about
 breadcrumb: ""
-last_crawled: "2026-12-23T06:11:22.321918+05:30"
+last_crawled: "2026-12-24T06:17:19.372700+05:30"
 ---
 
 About UsHistoryLeadershipThe PES WayFacultyInfrastructureGiving to PESWork With Us

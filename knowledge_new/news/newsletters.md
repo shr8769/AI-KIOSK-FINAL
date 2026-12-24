@@ -3,7 +3,7 @@ title: "Newsletters"
 url: https://pes.edu/newsletters
 category: news
 breadcrumb: ""
-last_crawled: "2026-12-23T06:20:14.466394+05:30"
+last_crawled: "2026-12-24T06:16:16.021661+05:30"
 ---
 
 Campus Life OverviewArt & CultureSports & AthleticsScience & TechClubs & ActivitiesSocial ImpactNewslettersCampusesEvents(opens in a new tab)News(opens in a new tab)
@@ -71,4 +71,4 @@ Admissions Open
 
 ## Contact Information
 
-**Phone:** 3202412022, 7202612025
+**Phone:** 7202612025, 3202412022

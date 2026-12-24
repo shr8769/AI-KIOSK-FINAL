@@ -3,7 +3,7 @@ title: "Qualifying Exams"
 url: https://pes.edu/exams
 category: admissions
 breadcrumb: ""
-last_crawled: "2026-12-23T06:18:31.268880+05:30"
+last_crawled: "2026-12-24T06:11:52.076509+05:30"
 ---
 
 PES Entrance Process(opens in a new tab)Eligibility & OverviewQualifying ExamsProgram IntakeFee DetailsImportant DatesDocuments RequiredScholarshipsLoyalty ProgramTransportationHostelFAQs

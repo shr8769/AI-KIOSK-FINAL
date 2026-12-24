@@ -1,15 +1,65 @@
 ---
-title: "Calendar — PES University Events — events.pes.edu"
-url: https://events.pes.edu/calendar
+title: "Academic Calendar"
+url: https://pes.edu/calendar
 category: academic_calendar
 breadcrumb: ""
-last_crawled: "2026-12-23T06:14:57.473456+05:30"
+last_crawled: "2026-12-24T06:21:23.718618+05:30"
 ---
 
-Go toPES.eduNewsResearchClubsAdmissionsUniversity CampusesRing Road CampusEngineering, management & designElectronic City CampusEngineering & applied sciencesHanumanthanagar CampusNorth campus programsMedical & HealthcarePESIMSRPESUIMSRPES University HospitalPES Hospital, KuppamGet StartedAll CampusesUpcoming EventsContact SupportNot sure which campus?Explore events happening across every PES University campus and affiliated institution.Compare CampusesAll Campuses080-10-297297Top DepartmentsManagement Studies419 eventsCommerce121 eventsLaw101 eventsMore DepartmentsComputer Science· 60Electronics & Communications· 34Computer Science (AIML)· 29Psychology· 29Pharmacy· 25Architecture· 10Science & Humanities· 10Computer Applications· 9Electrical & Electronics· 9All Departments21 departments, 1 placeFrom Computer Science to Management Studies — every department's events in one browsable list.Browse All DepartmentsAll DepartmentsBrowse by TagPopular Tags#Clubs & Activities561 events#Talks278 events#Workshop255 eventsMore Tags#Technical· 120#Management· 113#InfoSession· 71#Cultural· 62#Admissions· 54All TagsCan't find a topic?Every event is tagged — browse the full topic cloud to find exactly what you're after.Browse All TagsAll TagsFeatured EventsHomeBrowse by CampusUniversity CampusesPESU RR Campus1286PESU EC Campus167PESU HN Campus102PESUIMSR0PESIMSR0PES University Hospital0PES Hospital, Kuppam0All CampusesBrowse by DepartmentTop DepartmentsManagement Studies419Commerce121Law101All DepartmentsBrowse by TagsPopular Tags#Clubs & Activities561#Talks278#Workshop255All TagsVenuesCalendarGuestsBack to PES.eduNewsResearchClubsBrowse EventsHome/CalendarPlan aheadTheEvents CalendarEvery hackathon, talk, fest and workshop — plus the full academic calendar of holidays and exams — across every PES University campus.December 2026Jump to todayAllEvent calendarHoliday calendarSunMonTueWedThuFriSat123Staying Relevant in This Ever Changing World45678910111213141516171819202122232425262728293031Select a dateClick any day on the calendar to see its events here.PES Events SearchESCQuick filtersLive nowBrowse all eventsUpcoming eventsPESU RR CampusPESU EC CampusPESU HN CampusPESUIMSRPESIMSRPES University HospitalPES Hospital, KuppamPopular tags#Clubs & Activities#Talks#Workshop#Technical#Management#InfoSession#Cultural#Admissions#Research#SocialActivities#Innovation#Academics#Cash Prize#Art#Music#Skill Building#Webinar#Conference#Alumni#Dance#Sports#Photography#Debate#Coding#Food#Entrepreneurship#Books#Media#Reading#Symposium#Entrepreneur#StartupPressEnterto search  ·Ctrl+Kto toggle  ·Escto closePlease confirmAre you sure?CancelConfirm
+All ProgramsUndergraduatePostgraduateResearch ProgramsAcademics OverviewInstitutes & DepartmentsExecutive EducationWIL ProgramFacultyLearning ToolsAcademic Calendar
+Academic Calendar
+[All Programs](https://pes.edu/programs/)
+[Undergraduate](https://pes.edu/undergraduate/)
+[Postgraduate](https://pes.edu/postgraduate/)
+[Research Programs](https://pes.edu/research/)
+[Academics Overview](https://pes.edu/academics/)
+[Institutes & Departments](https://pes.edu/departments/)
+[Executive Education](https://pes.edu/executive/)
+[WIL Program](https://pes.edu/wilp/)
+[Faculty](https://pes.edu/faculty/)
+[Learning Tools](https://pes.edu/tools/)
+[Academic Calendar](https://pes.edu/calendar/)
+[Home](https://pes.edu/)
+/
+[Academics](https://pes.edu/academics/)
+/
+Academic Calendar
+Academics
 
----
+# Academic Calendar
 
-## Contact Information
+Our academic calendar provides a comprehensive schedule of important dates and events throughout the academic year. This organized and accessible calendar helps students, faculty, and staff plan their activities effectively and stay informed about key academic milestones.
 
-**Phone:** 0801029729
+### 2026-27
+
+[AY 2026-27 (Jan 2026 to May 2026)](https://drive.google.com/file/d/1iuPmdXAbK5bsLrh5LGSkVxaPXCHW57iT/view?usp=sharing)
+[AY 2026-27 (Aug 2026 to Dec 2026)](https://drive.google.com/file/d/1A90UwD7bFUcmmNGDegsJ-EkeNFh8pvXF/view?usp=sharing)
+
+### 2025-26
+
+[AY 2025-26 (Jan 2025 to May 2025)](https://drive.google.com/file/d/1ZUkN7YYyFQQJZZhOtCWipEkffEzf5TfX/view?usp=sharing)
+[AY 2025-26 (Aug 2025 to Dec 2025 - UG Sem 3, 5, 7, 9)](https://docs.google.com/document/d/1fAsO5cqo6fIkReF1KaFEz_Mdz3bfkK_s/edit?usp=sharing&ouid=108067722720268860594&rtpof=true&sd=true)
+[AY 2025-26 (Aug 2025 to Dec 2025 - UG Sem 1 Non-Engg)](https://docs.google.com/document/d/1s8MtrbGNoKTg8vblShB6k81W5eD2NCDx/edit?usp=sharing&ouid=108067722720268860594&rtpof=true&sd=true)
+[AY 2025-26 (Aug 2025 to Jan 2026 - UG Sem 1 B.Tech, B.Arch, B.Pharm)](https://docs.google.com/document/d/1jGmNY2xpfjalqlrUqW359fWEbq3ZUVLQ/edit?usp=sharing&ouid=108067722720268860594&rtpof=true&sd=true)
+Admissions
+
+## How to apply
+
+See the eligibility criteria and important information for our programs
+
+[Learn more](https://pes.edu/admissions/)
+[Study at PESAdmissions OpenRegister for Admissions Now](https://admissions.pes.edu/)
+Explore
+
+## You may also beinterested in
+
+**03**
+[01Giving to PESThe generous support from patrons like you has been instrumental in the remarkable growth of our university. Your continued contribution will play a vital role in transforming PES into a world-class university.](https://pes.edu/give/)
+[02Staying in TouchJoin Alumni Network: The PES website supports the alumni network. All a student needs to do is create an account and you can start connecting with our Alumni to access a range of opportunities and benefits.](https://pes.almaconnect.com/)
+[03Discovering our NewslettersThe Student Newsletter is your guide to what’s happening on campus and in the student community. Find out about PES events, leadership, career and the amazing achievements of your fellow PESU students!](https://pes.edu/newsletters/)
+
+Admissions Open
+
+## Are you ready to get started on your university journey?
+
+[Apply](https://admissions.pes.edu/)

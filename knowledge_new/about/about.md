@@ -3,7 +3,7 @@ title: "About"
 url: https://pes.edu/about
 category: about
 breadcrumb: ""
-last_crawled: "2026-12-23T06:14:51.017849+05:30"
+last_crawled: "2026-12-24T06:20:56.689658+05:30"
 ---
 
 About UsHistoryLeadershipThe PES WayFacultyInfrastructureGiving to PESWork With Us
@@ -91,4 +91,3 @@ Admissions Open
 ## Are you ready to get started on your university journey?
 
 [Apply](https://admissions.pes.edu/)
-[Learn More](https://admissions.pes.edu/)

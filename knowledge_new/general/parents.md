@@ -3,7 +3,7 @@ title: "Parents"
 url: https://pes.edu/parents
 category: general
 breadcrumb: ""
-last_crawled: "2026-12-23T06:17:53.205556+05:30"
+last_crawled: "2026-12-24T06:17:11.890890+05:30"
 ---
 
 [Home](https://pes.edu/)
@@ -90,4 +90,4 @@ Admissions Open
 
 ## Contact Information
 
-**Phone:** +918010297297, +918022429391, 0801029729
+**Phone:** +918010297297, 0801029729, +918022429391

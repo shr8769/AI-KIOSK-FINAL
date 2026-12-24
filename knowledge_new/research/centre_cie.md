@@ -3,7 +3,7 @@ title: "Centre for Innovation and Entrepreneurship | Research"
 url: https://research.pes.edu/centre/cie
 category: research
 breadcrumb: ""
-last_crawled: "2026-12-23T06:14:35.712969+05:30"
+last_crawled: "2026-12-24T06:11:58.045631+05:30"
 ---
 
 [Home](https://research.pes.edu/)
