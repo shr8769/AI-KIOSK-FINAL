@@ -3,7 +3,7 @@ title: "Scholarships"
 url: https://pes.edu/scholarships
 category: scholarships
 breadcrumb: ""
-last_crawled: "2026-12-24T06:16:31.034555+05:30"
+last_crawled: "2026-12-25T06:15:17.395633+05:30"
 ---
 
 PES Entrance Process(opens in a new tab)Eligibility & OverviewQualifying ExamsProgram IntakeFee DetailsImportant DatesDocuments RequiredScholarshipsLoyalty ProgramTransportationHostelFAQs

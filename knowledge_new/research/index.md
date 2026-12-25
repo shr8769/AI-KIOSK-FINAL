@@ -3,7 +3,7 @@ title: "Research @ PES University"
 url: https://research.pes.edu/
 category: research
 breadcrumb: ""
-last_crawled: "2026-12-24T06:20:02.130594+05:30"
+last_crawled: "2026-12-25T06:13:06.062208+05:30"
 ---
 
 # Advancing Knowledge,Innovation& Impact
@@ -26,13 +26,13 @@ Space Science
 **Satellites, sensing & space technology**
 **500+**
 Active Researchers
-**6,000+**
+**4,300+**
 Publications Till Date
-**30+**
+**102+**
 Patents Published
 **10+ Cr**
 Research Grants Funded
-**30+**
+**38+**
 Patents
 **31**
 Research Centres
@@ -64,7 +64,7 @@ Basic research
 A systematic pursuit of fundamental knowledge, informed by student, faculty and researcher projects.
 
 ![Research at PES University](https://research.pes.edu/static/assets/img/pages/about.jpeg)
-**3,692**
+**4,300+**
 papers published
 Applied research
 
@@ -156,10 +156,10 @@ Selected years shown. Full listings are on IRINS.
 
 [Explore publications](https://research.pes.edu/publications/)
 Patents
-30+
-patents granted · 100+ published, managed by the IPR Centre
-21 India
-4 United States
+38+
+patents granted · 102+ published, managed by the IPR Centre
+33 India
+5 United States
 AI / ML
 Healthcare
 Security
@@ -267,9 +267,9 @@ Stay updated with the latest news and announcements from across PES University.
 
 Stay updated with upcoming events happening across all PES University campuses, from workshops to convocation.
 
-[24 DecRedefine Your Stepping Stone to Success](https://events.pes.edu/11652/)
 [10 Jun31st International Advanced Computing and Communication Conference](https://events.pes.edu/11537/)
 [10 JunMulti - Agent Systems and Decentralized Intelligence](https://events.pes.edu/11523/)
+[24 DecRedefine Your Stepping Stone to Success](https://events.pes.edu/11652/)
 [03 DecStaying Relevant in This Ever Changing World](https://events.pes.edu/11651/)
 [Browse All Events](https://events.pes.edu/)
 
@@ -301,6 +301,6 @@ Bengaluru – 560085, Karnataka, India
 
 ## Contact Information
 
-**Emails:** office.deanresearch@pes.edu, Emailoffice.deanresearch@pes.edu
+**Emails:** Emailoffice.deanresearch@pes.edu, office.deanresearch@pes.edu
 
 **Phone:** 2020202320, 3956768759

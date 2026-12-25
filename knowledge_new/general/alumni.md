@@ -3,7 +3,7 @@ title: "Alumni"
 url: https://pes.edu/alumni
 category: general
 breadcrumb: ""
-last_crawled: "2026-12-24T06:21:04.744376+05:30"
+last_crawled: "2026-12-25T06:13:28.000442+05:30"
 ---
 
 [Home](https://pes.edu/)

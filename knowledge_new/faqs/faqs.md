@@ -3,7 +3,7 @@ title: "FAQs"
 url: https://pes.edu/faqs
 category: faqs
 breadcrumb: ""
-last_crawled: "2026-12-24T06:13:25.602456+05:30"
+last_crawled: "2026-12-25T06:09:26.341089+05:30"
 ---
 
 PES Entrance Process(opens in a new tab)Eligibility & OverviewQualifying ExamsProgram IntakeFee DetailsImportant DatesDocuments RequiredScholarshipsLoyalty ProgramTransportationHostelFAQs
@@ -298,6 +298,6 @@ Admissions Open
 
 ## Contact Information
 
-**Emails:** admissions@pes.edu, admissionsupport@pes.edu, dean.research@pes.edu
+**Emails:** dean.research@pes.edu, admissions@pes.edu, admissionsupport@pes.edu
 
 **Phone:** 0801029729, 08010297297

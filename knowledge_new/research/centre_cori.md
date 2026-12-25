@@ -3,7 +3,7 @@ title: "Crucible of Research and Innovation | Research"
 url: https://research.pes.edu/centre/cori
 category: research
 breadcrumb: ""
-last_crawled: "2026-12-24T06:11:29.610644+05:30"
+last_crawled: "2026-12-25T06:07:37.528383+05:30"
 ---
 
 [Home](https://research.pes.edu/)
