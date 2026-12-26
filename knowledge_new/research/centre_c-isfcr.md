@@ -3,7 +3,7 @@ title: "Centre of Excellence in Information Security, Forensics and Cyber Resili
 url: https://research.pes.edu/centre/c-isfcr
 category: research
 breadcrumb: ""
-last_crawled: "2026-12-25T06:13:19.804128+05:30"
+last_crawled: "2026-12-26T06:01:24.661001+05:30"
 ---
 
 [Home](https://research.pes.edu/)
