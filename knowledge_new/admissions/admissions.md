@@ -3,7 +3,7 @@ title: "Admissions"
 url: https://pes.edu/admissions
 category: admissions
 breadcrumb: ""
-last_crawled: "2026-12-26T05:56:00.337560+05:30"
+last_crawled: "2026-12-27T05:25:21.833838+05:30"
 ---
 
 PES Entrance Process(opens in a new tab)Eligibility & OverviewQualifying ExamsProgram IntakeFee DetailsImportant DatesDocuments RequiredScholarshipsLoyalty ProgramTransportationHostelFAQs
@@ -586,4 +586,4 @@ Admissions Open
 
 **Emails:** admissions@pes.edu
 
-**Phone:** 0801029729, 08010297297
+**Phone:** 08010297297, 0801029729

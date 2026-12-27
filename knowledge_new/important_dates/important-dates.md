@@ -3,7 +3,7 @@ title: "Important Dates"
 url: https://pes.edu/important-dates
 category: important_dates
 breadcrumb: ""
-last_crawled: "2026-12-26T06:01:11.750379+05:30"
+last_crawled: "2026-12-27T05:28:31.692609+05:30"
 ---
 
 PES Entrance Process(opens in a new tab)Eligibility & OverviewQualifying ExamsProgram IntakeFee DetailsImportant DatesDocuments RequiredScholarshipsLoyalty ProgramTransportationHostelFAQs
@@ -113,4 +113,4 @@ Admissions Open
 
 ## Contact Information
 
-**Phone:** 0801029729, 08010297297
+**Phone:** 08010297297, 0801029729

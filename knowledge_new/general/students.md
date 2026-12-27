@@ -3,7 +3,7 @@ title: "Prospective Students"
 url: https://pes.edu/students
 category: general
 breadcrumb: ""
-last_crawled: "2026-12-26T06:00:56.496925+05:30"
+last_crawled: "2026-12-27T05:31:03.210004+05:30"
 ---
 
 [Home](https://pes.edu/)

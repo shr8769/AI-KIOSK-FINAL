@@ -3,7 +3,7 @@ title: "Hostel"
 url: https://pes.edu/hostel
 category: hostels
 breadcrumb: ""
-last_crawled: "2026-12-26T06:02:09.775067+05:30"
+last_crawled: "2026-12-27T05:33:43.814205+05:30"
 ---
 
 PES Entrance Process(opens in a new tab)Eligibility & OverviewQualifying ExamsProgram IntakeFee DetailsImportant DatesDocuments RequiredScholarshipsLoyalty ProgramTransportationHostelFAQs
@@ -75,4 +75,4 @@ Admissions Open
 
 ## Contact Information
 
-**Phone:** 0801029729, 08010297297
+**Phone:** 08010297297, 0801029729
