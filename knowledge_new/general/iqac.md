@@ -3,7 +3,7 @@ title: "IQAC"
 url: https://pes.edu/iqac
 category: general
 breadcrumb: ""
-last_crawled: "2026-12-27T05:35:10.644693+05:30"
+last_crawled: "2026-12-29T08:42:07.711694+05:30"
 ---
 
 NAAC OverviewIQACAQARAccreditation OutcomesSelf Study ReportNIRF
@@ -110,4 +110,4 @@ Admissions Open
 
 ## Contact Information
 
-**Emails:** pesuiqac@pes.edu, commentspesuiqac@pes.edu
+**Emails:** commentspesuiqac@pes.edu, pesuiqac@pes.edu

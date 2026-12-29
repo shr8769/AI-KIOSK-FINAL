@@ -3,7 +3,7 @@ title: "Documents Required"
 url: https://pes.edu/docs
 category: admissions
 breadcrumb: ""
-last_crawled: "2026-12-27T05:26:08.190249+05:30"
+last_crawled: "2026-12-29T08:50:40.264834+05:30"
 ---
 
 PES Entrance Process(opens in a new tab)Eligibility & OverviewQualifying ExamsProgram IntakeFee DetailsImportant DatesDocuments RequiredScholarshipsLoyalty ProgramTransportationHostelFAQs
