@@ -3,7 +3,7 @@ title: "Placements"
 url: https://pes.edu/placements
 category: placements
 breadcrumb: ""
-last_crawled: "2026-12-30T06:59:55.564031+05:30"
+last_crawled: "2026-12-31T06:45:12.590232+05:30"
 ---
 
 [Home](https://pes.edu/)

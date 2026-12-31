@@ -3,7 +3,7 @@ title: "Anti-Ragging"
 url: https://pes.edu/antiragging
 category: general
 breadcrumb: ""
-last_crawled: "2026-12-30T07:04:47.125352+05:30"
+last_crawled: "2026-12-31T06:51:58.688557+05:30"
 ---
 
 [All Programs](https://pes.edu/programs/)

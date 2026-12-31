@@ -3,7 +3,7 @@ title: "Bachelor of Design (B.Des)"
 url: https://pes.edu/bdes
 category: general
 breadcrumb: ""
-last_crawled: "2026-12-30T07:09:36.281699+05:30"
+last_crawled: "2026-12-31T06:47:15.024456+05:30"
 ---
 
 All ProgramsUndergraduatePostgraduateResearch ProgramsAcademics OverviewInstitutes & DepartmentsExecutive EducationWIL ProgramFacultyLearning ToolsAcademic Calendar
@@ -464,6 +464,6 @@ Unleash your potential and become a trailblazer in the world of design. Apply no
 
 ## Contact Information
 
-**Emails:** Emailadmissions@pes.edu, admissions@pes.edu
+**Emails:** admissions@pes.edu, Emailadmissions@pes.edu
 
-**Phone:** 08010297297, 0801029729
+**Phone:** 0801029729, 08010297297

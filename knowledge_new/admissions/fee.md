@@ -3,7 +3,7 @@ title: "Fee Details"
 url: https://pes.edu/fee
 category: admissions
 breadcrumb: ""
-last_crawled: "2026-12-30T07:07:25.075403+05:30"
+last_crawled: "2026-12-31T06:53:18.810684+05:30"
 ---
 
 PES Entrance Process(opens in a new tab)Eligibility & OverviewQualifying ExamsProgram IntakeFee DetailsImportant DatesDocuments RequiredScholarshipsLoyalty ProgramTransportationHostelFAQs
@@ -398,4 +398,4 @@ Admissions Open
 
 **Emails:** admissions@pes.edu
 
-**Phone:** 08010297297, 0801029729
+**Phone:** 0801029729, 08010297297

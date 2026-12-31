@@ -3,7 +3,7 @@ title: "NIRF"
 url: https://pes.edu/nirf
 category: about
 breadcrumb: ""
-last_crawled: "2026-12-30T07:04:21.387300+05:30"
+last_crawled: "2026-12-31T06:46:30.526043+05:30"
 ---
 
 NAAC OverviewIQACAQARAccreditation OutcomesSelf Study ReportNIRF
@@ -54,4 +54,4 @@ Admissions Open
 
 ## Contact Information
 
-**Emails:** emailpesuiqac@pes.edu, pesuiqac@pes.edu
+**Emails:** pesuiqac@pes.edu, emailpesuiqac@pes.edu

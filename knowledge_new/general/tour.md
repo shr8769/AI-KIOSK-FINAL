@@ -3,7 +3,7 @@ title: "Welcome to PES University Campus Tour"
 url: https://pes.edu/tour
 category: general
 breadcrumb: ""
-last_crawled: "2026-12-30T07:03:19.645859+05:30"
+last_crawled: "2026-12-31T06:50:21.866910+05:30"
 ---
 
 PES Entrance Process(opens in a new tab)Eligibility & OverviewQualifying ExamsProgram IntakeFee DetailsImportant DatesDocuments RequiredScholarshipsLoyalty ProgramTransportationHostelFAQs
@@ -75,4 +75,4 @@ Admissions Open
 
 ## Contact Information
 
-**Phone:** 08010297297, 0801029729
+**Phone:** 0801029729, 08010297297

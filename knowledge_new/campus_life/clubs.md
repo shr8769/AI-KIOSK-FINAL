@@ -3,7 +3,7 @@ title: "Clubs and Activities"
 url: https://pes.edu/clubs
 category: campus_life
 breadcrumb: ""
-last_crawled: "2026-12-30T07:10:45.696920+05:30"
+last_crawled: "2026-12-31T06:46:15.533021+05:30"
 ---
 
 Campus Life OverviewArt & CultureSports & AthleticsScience & TechClubs & ActivitiesSocial ImpactNewslettersCampusesEvents(opens in a new tab)News(opens in a new tab)
@@ -41,18 +41,18 @@ From robotics and research to music, dance and social causes – a few of the mo
 - 165+Student clubs
 - 3Campuses
 
-- TechnicalAURAWelcome to the cutting-edge world of the CSE(AI&ML) Club! focusing specifically on the exciting realm of Machine Learning (ML). Here, enthusiasts and experts alike converge to explore, discuss, and innovate in the dynamic field of ML.RR Campus14393views9876likes(opens on clubs.pes.edu in a new tab)
-- CulturalKannada KootaKarnataka Culture Language TechnicalRR Campus10283views1445likes(opens on clubs.pes.edu in a new tab)
-- TechnicalThe Alcoding ClubComputer ScienceRR Campus9292views693likes(opens on clubs.pes.edu in a new tab)
-- TechnicalGronITThe Green Computing ClubRR Campus9233views1042likes(opens on clubs.pes.edu in a new tab)
-- CreativeShunyaShunya, the official math club across all campuses of PES University, is an analysis-driven and a research-oriented club.PES University8087views331likes(opens on clubs.pes.edu in a new tab)
-- TechnicalHackerSpaceHackerSpace is a student-driven Development ClubPES University7291views1290likes(opens on clubs.pes.edu in a new tab)
-- EntrepreneurshipThe Entrepreneurship ClubThe Entrepreneurship Club is for those who dream beyond the rational limits and for those who seek to make it a realityEC Campus7038views446likes(opens on clubs.pes.edu in a new tab)
-- ClubIEEE Robotics and Automation Society (PESU Student Chapter)We magnify inefficiency to automate efficientlyPES University7027views618likes(opens on clubs.pes.edu in a new tab)
-- MFSportsMastadon Football MenFootball in PES University has come a long way in the past few years.RR Campus7015views214likes(opens on clubs.pes.edu in a new tab)
-- DSTechnicalDeveloper Student Clubs (DSC)Computer ScienceRR Campus6809views1481likes(opens on clubs.pes.edu in a new tab)
-- AOthersAIKYAThe youth Initiative of The Akshaya Patra Foundation!RR Campus6754views60likes(opens on clubs.pes.edu in a new tab)
-- OthersPakasiddhiThe Food ClubHN Campus6233views18likes(opens on clubs.pes.edu in a new tab)
+- TechnicalAURAWelcome to the cutting-edge world of the CSE(AI&ML) Club! focusing specifically on the exciting realm of Machine Learning (ML). Here, enthusiasts and experts alike converge to explore, discuss, and innovate in the dynamic field of ML.RR Campus14420views9876likes(opens on clubs.pes.edu in a new tab)
+- CulturalKannada KootaKarnataka Culture Language TechnicalRR Campus10297views1445likes(opens on clubs.pes.edu in a new tab)
+- TechnicalThe Alcoding ClubComputer ScienceRR Campus9312views693likes(opens on clubs.pes.edu in a new tab)
+- TechnicalGronITThe Green Computing ClubRR Campus9248views1042likes(opens on clubs.pes.edu in a new tab)
+- CreativeShunyaShunya, the official math club across all campuses of PES University, is an analysis-driven and a research-oriented club.PES University8105views331likes(opens on clubs.pes.edu in a new tab)
+- TechnicalHackerSpaceHackerSpace is a student-driven Development ClubPES University7307views1290likes(opens on clubs.pes.edu in a new tab)
+- EntrepreneurshipThe Entrepreneurship ClubThe Entrepreneurship Club is for those who dream beyond the rational limits and for those who seek to make it a realityEC Campus7053views446likes(opens on clubs.pes.edu in a new tab)
+- ClubIEEE Robotics and Automation Society (PESU Student Chapter)We magnify inefficiency to automate efficientlyPES University7039views618likes(opens on clubs.pes.edu in a new tab)
+- MFSportsMastadon Football MenFootball in PES University has come a long way in the past few years.RR Campus7028views214likes(opens on clubs.pes.edu in a new tab)
+- DSTechnicalDeveloper Student Clubs (DSC)Computer ScienceRR Campus6824views1481likes(opens on clubs.pes.edu in a new tab)
+- AOthersAIKYAThe youth Initiative of The Akshaya Patra Foundation!RR Campus6768views60likes(opens on clubs.pes.edu in a new tab)
+- OthersPakasiddhiThe Food ClubHN Campus6246views18likes(opens on clubs.pes.edu in a new tab)
 
 **Explore all 165 clubs on Clubs @ PESU**
 Every club has its own page with events, members and how to join.
