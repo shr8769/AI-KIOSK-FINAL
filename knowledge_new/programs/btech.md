@@ -3,7 +3,7 @@ title: "Bachelor of Technology (B.Tech)"
 url: https://pes.edu/btech
 category: programs
 breadcrumb: ""
-last_crawled: "2026-12-31T06:48:14.734104+05:30"
+last_crawled: "2027-01-01T07:05:29.706326+05:30"
 ---
 
 All ProgramsUndergraduatePostgraduateResearch ProgramsAcademics OverviewInstitutes & DepartmentsExecutive EducationWIL ProgramFacultyLearning ToolsAcademic Calendar
@@ -511,6 +511,6 @@ Study at PES
 
 ## Contact Information
 
-**Emails:** admissions@pes.edu, Emailadmissions@pes.edu
+**Emails:** Emailadmissions@pes.edu, admissions@pes.edu
 
 **Phone:** 0801029729, 08010297297

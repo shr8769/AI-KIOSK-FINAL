@@ -3,7 +3,7 @@ title: "Campus Life"
 url: https://pes.edu/campus-life
 category: campus_life
 breadcrumb: ""
-last_crawled: "2026-12-31T06:45:20.855841+05:30"
+last_crawled: "2027-01-01T07:03:50.435107+05:30"
 ---
 
 Campus Life OverviewArt & CultureSports & AthleticsScience & TechClubs & ActivitiesSocial ImpactNewslettersCampusesEvents(opens in a new tab)News(opens in a new tab)

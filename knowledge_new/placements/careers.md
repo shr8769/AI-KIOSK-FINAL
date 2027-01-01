@@ -3,7 +3,7 @@ title: "Work With Us"
 url: https://pes.edu/careers
 category: placements
 breadcrumb: ""
-last_crawled: "2026-12-31T06:54:32.031072+05:30"
+last_crawled: "2027-01-01T07:07:56.181193+05:30"
 ---
 
 About UsHistoryLeadershipThe PES WayFacultyInfrastructureGiving to PESWork With Us
@@ -106,4 +106,4 @@ Admissions Open
 
 ## Contact Information
 
-**Emails:** tocareers@pes.edu, CVcareers@pes.edu, careers@pes.edu
+**Emails:** tocareers@pes.edu, careers@pes.edu, CVcareers@pes.edu

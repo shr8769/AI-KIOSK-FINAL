@@ -3,7 +3,7 @@ title: "Loyalty Program"
 url: https://pes.edu/loyalty
 category: admissions
 breadcrumb: ""
-last_crawled: "2026-12-31T06:48:39.006181+05:30"
+last_crawled: "2027-01-01T07:13:35.378824+05:30"
 ---
 
 PES Entrance Process(opens in a new tab)Eligibility & OverviewQualifying ExamsProgram IntakeFee DetailsImportant DatesDocuments RequiredScholarshipsLoyalty ProgramTransportationHostelFAQs

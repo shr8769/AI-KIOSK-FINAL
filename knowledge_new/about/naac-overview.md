@@ -3,7 +3,7 @@ title: "NAAC"
 url: https://pes.edu/naac-overview
 category: about
 breadcrumb: ""
-last_crawled: "2026-12-31T06:51:21.140106+05:30"
+last_crawled: "2027-01-01T07:13:11.453318+05:30"
 ---
 
 NAAC OverviewIQACAQARAccreditation OutcomesSelf Study ReportNIRF

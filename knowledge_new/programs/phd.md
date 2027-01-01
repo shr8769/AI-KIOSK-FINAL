@@ -3,7 +3,7 @@ title: "Ph.D. and M.Tech. by Research"
 url: https://pes.edu/phd
 category: programs
 breadcrumb: ""
-last_crawled: "2026-12-31T06:56:29.650934+05:30"
+last_crawled: "2027-01-01T07:15:17.055698+05:30"
 ---
 
 All ProgramsUndergraduatePostgraduateResearch ProgramsAcademics OverviewInstitutes & DepartmentsExecutive EducationWIL ProgramFacultyLearning ToolsAcademic Calendar
@@ -119,6 +119,7 @@ Interested and eligible candidates should apply through the prescribed applicati
 
 Notices
 Notifications
+[NOTIFICATION #233Ph.D / M.Tech (by Research) course work exam ESA February 2027Learn More](https://drive.google.com/file/d/1hQXMzgRudUa931txdiFYGs7eJ_kYrF9T/view?usp=sharing)
 [NOTIFICATION #224Ph.D / M.Tech (by Research) Entrance Exam October 2026.Learn More](https://drive.google.com/file/d/10aY4H2Q3xJLSJz30Nm26ZDw2euVL_Ytr/view?usp=sharing)
 [NOTIFICATION #213Ph.D / M.Tech (by Research) course work exam ESA August 2026Learn More](https://drive.google.com/file/d/1595pvIgT3GvPVlFKSZlm6FZjzkMdTBME/view?usp=sharing)
 [NOTIFICATION #197Ph.D / M.Tech (by Research) Exam Notification March 2026Learn More](https://drive.google.com/file/d/1AQG8DVU81AERiB4PD2Ys4Saf4mgMHhwW/view?usp=sharing)

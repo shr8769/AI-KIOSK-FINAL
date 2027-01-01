@@ -3,7 +3,7 @@ title: "Transportation"
 url: https://pes.edu/transportation
 category: transportation
 breadcrumb: ""
-last_crawled: "2026-12-31T06:49:09.637818+05:30"
+last_crawled: "2027-01-01T07:07:39.487169+05:30"
 ---
 
 PES Entrance Process(opens in a new tab)Eligibility & OverviewQualifying ExamsProgram IntakeFee DetailsImportant DatesDocuments RequiredScholarshipsLoyalty ProgramTransportationHostelFAQs

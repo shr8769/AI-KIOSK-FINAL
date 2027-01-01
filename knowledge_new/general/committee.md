@@ -3,7 +3,7 @@ title: "Internal Committee"
 url: https://pes.edu/committee
 category: general
 breadcrumb: ""
-last_crawled: "2026-12-31T06:51:05.506143+05:30"
+last_crawled: "2027-01-01T07:05:45.781854+05:30"
 ---
 
 [Home](https://pes.edu/)
@@ -96,4 +96,4 @@ Admissions Open
 
 ## Contact Information
 
-**Emails:** sajeevnair@pes.edu, 168@pesu.pes.edu, reka.disha@gmail.com, chandvinishekar@gmail.com, jayshreenadig@pes.edu, poojaagarwal@pes.edu, pesuicmember@pes.edu, psychiatry@pesuimsr.pes.edu, ankitapandey@pes.edu, nanitha@pes.edu
+**Emails:** psychiatry@pesuimsr.pes.edu, nanitha@pes.edu, sajeevnair@pes.edu, 168@pesu.pes.edu, jayshreenadig@pes.edu, reka.disha@gmail.com, poojaagarwal@pes.edu, pesuicmember@pes.edu, chandvinishekar@gmail.com, ankitapandey@pes.edu
