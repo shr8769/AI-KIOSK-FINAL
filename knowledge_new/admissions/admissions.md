@@ -3,7 +3,7 @@ title: "Admissions"
 url: https://pes.edu/admissions
 category: admissions
 breadcrumb: ""
-last_crawled: "2027-01-01T07:03:26.683556+05:30"
+last_crawled: "2027-01-02T06:58:50.613095+05:30"
 ---
 
 PES Entrance Process(opens in a new tab)Eligibility & OverviewQualifying ExamsProgram IntakeFee DetailsImportant DatesDocuments RequiredScholarshipsLoyalty ProgramTransportationHostelFAQs

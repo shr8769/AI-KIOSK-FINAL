@@ -3,7 +3,7 @@ title: "JAGO"
 url: https://pes.edu/jago
 category: general
 breadcrumb: ""
-last_crawled: "2027-01-01T07:04:47.479980+05:30"
+last_crawled: "2027-01-02T07:08:18.356084+05:30"
 ---
 
 Campus Life OverviewArt & CultureSports & AthleticsScience & TechClubs & ActivitiesSocial ImpactNewslettersCampusesEvents(opens in a new tab)News(opens in a new tab)

@@ -3,7 +3,7 @@ title: "IQAC"
 url: https://pes.edu/iqac
 category: general
 breadcrumb: ""
-last_crawled: "2027-01-01T07:11:30.684307+05:30"
+last_crawled: "2027-01-02T07:10:51.099170+05:30"
 ---
 
 NAAC OverviewIQACAQARAccreditation OutcomesSelf Study ReportNIRF

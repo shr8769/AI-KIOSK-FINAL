@@ -3,7 +3,7 @@ title: "Ph.D. and M.Tech. by Research"
 url: https://pes.edu/phd
 category: programs
 breadcrumb: ""
-last_crawled: "2027-01-01T07:15:17.055698+05:30"
+last_crawled: "2027-01-02T07:11:24.571716+05:30"
 ---
 
 All ProgramsUndergraduatePostgraduateResearch ProgramsAcademics OverviewInstitutes & DepartmentsExecutive EducationWIL ProgramFacultyLearning ToolsAcademic Calendar
@@ -219,4 +219,4 @@ ADMISSIONS OPEN
 
 ## Contact Information
 
-**Emails:** dean.research@pes.edu, Researchdean.research@pes.edu
+**Emails:** Researchdean.research@pes.edu, dean.research@pes.edu

@@ -3,7 +3,7 @@ title: "Prospective Students"
 url: https://pes.edu/students
 category: general
 breadcrumb: ""
-last_crawled: "2027-01-01T07:13:27.181397+05:30"
+last_crawled: "2027-01-02T07:10:58.973332+05:30"
 ---
 
 [Home](https://pes.edu/)
@@ -80,4 +80,4 @@ Admissions Open
 
 ## Contact Information
 
-**Phone:** +918010297297, 0801029729, +918022429391
+**Phone:** 0801029729, +918022429391, +918010297297
